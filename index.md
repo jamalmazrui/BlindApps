@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 196 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 198 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "November 2026"
-version: "v1.17.0"
+version: "v1.18.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -21,7 +21,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-This directory lists 196 apps and tools made by 48 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 198 apps and tools made by 49 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -47,18 +47,18 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 196 apps from 48 developers, an average of 4.1 apps per developer (median 2). Of these, 21 developers have one app each; the most prolific are listed below.
+The directory holds 198 apps from 49 developers, an average of 4.0 apps per developer (median 2). Of these, 21 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
 - Windows only: 52 apps.
-- More than one platform: 45 apps.
+- More than one platform: 47 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
 - Linux, macOS, and Windows together: 13 apps.
-- Desktop (Linux, macOS, or Windows): 89 apps.
-- Phone or tablet (Android or iOS): 25 apps, of which 8 run on both.
+- Desktop (Linux, macOS, or Windows): 91 apps.
+- Phone or tablet (Android or iOS): 26 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
 - Co-created by two developers in this directory: 4 apps.
@@ -67,12 +67,12 @@ A platform is the kind of place an app runs: an operating system, the web, a dev
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 81
+- [Windows](#platform-windows): 83
 - [JAWS](#platform-jaws): 44
-- [macOS](#platform-macos): 30
+- [macOS](#platform-macos): 32
 - [NVDA](#platform-nvda): 27
-- [iOS](#platform-ios): 20
-- [Web](#platform-web): 18
+- [iOS](#platform-ios): 21
+- [Web](#platform-web): 19
 - [Linux](#platform-linux): 16
 - [Android](#platform-android): 13
 - [Claude Code](#platform-claude-code): 5
@@ -97,8 +97,8 @@ Most first; each app has one category.
 - [Screen readers and speech](#category-screen-readers-and-speech): 13
 - [Documents and reading](#category-documents-and-reading): 11
 - [Media and listening](#category-media-and-listening): 11
+- [Communication](#category-communication): 9
 - [Accessibility testing and remediation](#category-accessibility-testing-and-remediation): 7
-- [Communication](#category-communication): 7
 - [AI and visual assistance](#category-ai-and-visual-assistance): 6
 - [Games and game engines](#category-games-and-game-engines): 6
 - [Braille and tactile](#category-braille-and-tactile): 4
@@ -113,7 +113,7 @@ From the Tech field, where "(to build)" marks an AI used to make the app rather 
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 156 of the 196 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 156 of the 198 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
 - Python: 38
@@ -167,8 +167,8 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
 - GitHub: 101
-- Developer website: 80
-- App Store: 10
+- Developer website: 81
+- App Store: 11
 - NVDA Community Add-ons: 2
 - Google Play: 1
 - Microsoft Store: 1
@@ -1460,6 +1460,15 @@ A screen-reader-first internet radio player for every ACB Media stream plus tens
 
 ## R {#letter-r}
 
+### [Ramblio][ramblio] {#ramblio}
+
+An audio-first social network where members post short voice recordings, talk live in hangouts, gather in communities, and play games by ear.
+
+- Available from: App Store
+- Category: [Communication](#category-communication)
+- Developer: [Joshua Stirland][dev-stirland]
+- Platform: iOS, macOS, Web, Windows
+
 ### [Ramblio Scripts][dlee-ramblio] {#dlee-ramblio}
 
 Scripts for the Ramblio social media platform that make audio posts quicker to skim.
@@ -1880,6 +1889,15 @@ JAWS scripts, an NVDA add-on and resources for the Tween and OpenTween clients.
 - Platform: JAWS, NVDA
 - Tech: JAWS scripts, Python
 
+### [TweeseCake][tweesecake] {#tweesecake}
+
+A lightweight client that brings Mastodon, Bluesky, Telegram, GitHub, RSS, and other services into one keyboard-driven window of simple lists, and can also be run without its window.
+
+- Available from: Developer website
+- Category: [Communication](#category-communication)
+- Developer: [Joshua Stirland][dev-stirland]
+- Platform: macOS, Windows
+
 ### [Twitch JAWS Scripts][dlee-twitch] {#dlee-twitch}
 
 JAWS scripts for Twitch.
@@ -2220,21 +2238,22 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [Graphiti](#graphiti), Perry
 
-### iOS (20 apps) {#platform-ios}
+### iOS (21 apps) {#platform-ios}
 
 - [ACB Link](#acb-link), Doise
 - [BlindRSS for iOS](#blindrss-ios), Bracey
+- [The Card Place](#card-place), Ford
 - [Clipman](#clipman), Louis
 - [Intersector](#intersector), Salsiccia
 - [Lumin](#lumin), Ganesh
 - [Perspective Intelligence](#perspective-intelligence), Doise
 - [Phonon](#phonon), Louis
+- [Ramblio](#ramblio), Stirland
 - [ReVision Fitness](#revision-fitness), Merren
 - [RSS Quick](#rss-quick), Ford
 - [ScribeMe](#scribeme), Morad
 - [Seeing AI](#seeing-ai), Shaikh
 - [Sports Scores](#sports-scores), Ford
-- [The Card Place](#card-place), Ford
 - [TifloAcosta App](#tifloacosta-app), Acosta
 - [VAL: Voice, Alarm & Chimes](#val), Williams
 - [Vision AI Assistant](#vision-ai-assistant), Lovely
@@ -2309,7 +2328,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [tdsr](#tdsr), Spivey
 - [TTCom](#ttcom), Doug Lee
 
-### macOS (30 apps) {#platform-macos}
+### macOS (32 apps) {#platform-macos}
 
 - [AccessKit](#accesskit), Campbell
 - [AccessTerm](#accessterm), Meloy
@@ -2334,12 +2353,14 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Parallels Manager](#parallels-manager), Ford
 - [Perspective Intelligence](#perspective-intelligence), Doise
 - [Quill](#quill), Bishop and Arndt
+- [Ramblio](#ramblio), Stirland
 - [Remote Incident Manager](#rim), Campbell
 - [RSS Quick](#rss-quick), Ford
 - [tdsr](#tdsr), Spivey
 - [TG Drop Deck](#tg-drop-deck), Gebhard
 - [TG Spaces](#tg-spaces), Gebhard
 - [TTCom](#ttcom), Doug Lee
+- [TweeseCake](#tweesecake), Stirland
 - [VAL: Voice, Alarm & Chimes](#val), Williams
 
 ### NVDA (27 apps) {#platform-nvda}
@@ -2381,7 +2402,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [evvdroid](#evvdroid), Gillespie
 
-### Web (18 apps) {#platform-web}
+### Web (19 apps) {#platform-web}
 
 - [AccDC API](#accdc), Garaventa
 - [AccDC Technical Style Guide](#tsg), Garaventa
@@ -2396,13 +2417,14 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [LWorks Audio Games](#lworks), Erven
 - [NFB 2026 Convention Web App](#nfb26), Meddaugh
 - [NVDA Composer](#nvda-composer), Louis
+- [Ramblio](#ramblio), Stirland
 - [Start Testing](#start-testing), Arndt
 - [TifloAcosta App](#tifloacosta-app), Acosta
 - [Vision AI Assistant](#vision-ai-assistant), Lovely
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (81 apps) {#platform-windows}
+### Windows (83 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
@@ -2461,6 +2483,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [QuickMail](#quickmail), Ford
 - [Quill](#quill), Bishop and Arndt
 - [Quill Radio](#quill-radio), Bishop
+- [Ramblio](#ramblio), Stirland
 - [Remote Incident Manager](#rim), Campbell
 - [RSS Quick](#rss-quick), Ford
 - [ScanMaster](#scanmaster), Moodley
@@ -2478,6 +2501,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [TifloAcosta App](#tifloacosta-app), Acosta
 - [Time Zone Teller](#time-zone-teller), Leiby
 - [TTCom](#ttcom), Doug Lee
+- [TweeseCake](#tweesecake), Stirland
 - [urlCheck](#urlcheck), Mazrui
 - [urlFido](#urlfido), Mazrui
 - [vmtest](#vmtest), Ford
@@ -2537,14 +2561,16 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Graphiti](#graphiti), Perry
 - [Liblouis](#liblouis), Boyer
 
-### Communication (7 apps) {#category-communication}
+### Communication (9 apps) {#category-communication}
 
 - [Accessible Live Captions](#accessible-live-captions), Ford
 - [BlindFB](#blindfb), Bracey
 - [Fedra](#fedra), Gillespie
 - [Lumin](#lumin), Ganesh
 - [QuickMail](#quickmail), Ford
+- [Ramblio](#ramblio), Stirland
 - [TTCom](#ttcom), Doug Lee
+- [TweeseCake](#tweesecake), Stirland
 - [Zerogram](#zerogram), Karaca
 
 ### Developer tools and libraries (15 apps) {#category-developer-tools-and-libraries}
@@ -3048,6 +3074,11 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [NVDA Remote](#nvda-remote)
 - [tdsr](#tdsr)
 
+### [Joshua Stirland][dev-stirland] (2 apps) {#by-dev-stirland}
+
+- [Ramblio](#ramblio)
+- [TweeseCake](#tweesecake)
+
 ### [James "Jamie" Teh][dev-teh] (6 apps) {#by-dev-teh}
 
 - [App2Clap](#app2clap)
@@ -3235,6 +3266,8 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dlee-mtv]: https://dlee.org/mtv/
 [dlee-musescore]: https://dlee.org/musescore3/
 [dlee-ramblio]: https://dlee.org/ramblio/
+[ramblio]: https://apps.apple.com/us/app/ramblio/id6749940956
+[tweesecake]: https://tweesecake.app/
 [dlee-rig]: https://dlee.org/rig/
 [dlee-rsgames]: https://dlee.org/rsgames/
 [dlee-scrfix]: https://dlee.org/scrfix/
@@ -3313,6 +3346,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-salsiccia]: https://jamalmazrui.github.io/BlindDevelopers/#dev-salsiccia
 [dev-shaikh]: https://jamalmazrui.github.io/BlindDevelopers/#dev-shaikh
 [dev-spivey]: https://jamalmazrui.github.io/BlindDevelopers/#dev-spivey
+[dev-stirland]: https://jamalmazrui.github.io/BlindDevelopers/#dev-stirland
 [dev-teh]: https://jamalmazrui.github.io/BlindDevelopers/#dev-teh
 [dev-temm]: https://jamalmazrui.github.io/BlindDevelopers/#dev-temm
 [dev-toth]: https://jamalmazrui.github.io/BlindDevelopers/#dev-toth
