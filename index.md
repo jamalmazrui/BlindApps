@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 198 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 204 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
-date: "November 2026"
-version: "v1.18.0"
+date: "December 2026"
+version: "v1.19.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -21,7 +21,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-This directory lists 198 apps and tools made by 49 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 204 apps and tools made by 49 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -47,17 +47,17 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 198 apps from 49 developers, an average of 4.0 apps per developer (median 2). Of these, 21 developers have one app each; the most prolific are listed below.
+The directory holds 204 apps from 49 developers, an average of 4.2 apps per developer (median 2). Of these, 21 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
-- Windows only: 52 apps.
-- More than one platform: 47 apps.
+- Windows only: 57 apps.
+- More than one platform: 48 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
-- Linux, macOS, and Windows together: 13 apps.
-- Desktop (Linux, macOS, or Windows): 91 apps.
+- Linux, macOS, and Windows together: 14 apps.
+- Desktop (Linux, macOS, or Windows): 97 apps.
 - Phone or tablet (Android or iOS): 26 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
@@ -67,13 +67,13 @@ A platform is the kind of place an app runs: an operating system, the web, a dev
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 83
+- [Windows](#platform-windows): 89
 - [JAWS](#platform-jaws): 44
-- [macOS](#platform-macos): 32
+- [macOS](#platform-macos): 33
 - [NVDA](#platform-nvda): 27
 - [iOS](#platform-ios): 21
 - [Web](#platform-web): 19
-- [Linux](#platform-linux): 16
+- [Linux](#platform-linux): 17
 - [Android](#platform-android): 13
 - [Claude Code](#platform-claude-code): 5
 - [GitHub Copilot](#platform-github-copilot): 2
@@ -90,13 +90,13 @@ Most first; an app on several platforms counts once for each.
 Most first; each app has one category.
 
 - [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts): 62
-- [Audio and video production](#category-audio-and-video-production): 18
+- [Audio and video production](#category-audio-and-video-production): 19
+- [Developer tools and libraries](#category-developer-tools-and-libraries): 17
+- [Productivity and daily living](#category-productivity-and-daily-living): 17
 - [Files and system utilities](#category-files-and-system-utilities): 16
-- [Productivity and daily living](#category-productivity-and-daily-living): 16
-- [Developer tools and libraries](#category-developer-tools-and-libraries): 15
 - [Screen readers and speech](#category-screen-readers-and-speech): 13
-- [Documents and reading](#category-documents-and-reading): 11
-- [Media and listening](#category-media-and-listening): 11
+- [Documents and reading](#category-documents-and-reading): 12
+- [Media and listening](#category-media-and-listening): 12
 - [Communication](#category-communication): 9
 - [Accessibility testing and remediation](#category-accessibility-testing-and-remediation): 7
 - [AI and visual assistance](#category-ai-and-visual-assistance): 6
@@ -108,15 +108,15 @@ Most first; each app has one category.
 
 From the Tech field, where "(to build)" marks an AI used to make the app rather than one the app uses.
 
-- Using AI while it runs: 14 apps.
+- Using AI while it runs: 15 apps.
 - Built with the help of an AI: 32 apps.
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 156 of the 198 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 160 of the 204 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
-- Python: 38
+- Python: 41
 - C#: 12
 - Swift: 8
 - C++: 7
@@ -139,12 +139,12 @@ Counted from the Tech field, which is filled in for 156 of the 198 apps; an app 
 Engines, frameworks, and services from the Tech field that appear in two or more apps. Most first.
 
 - Claude (to build): 19
+- wxPython: 7
 - .NET Framework: 7
 - AI (to build): 6
 - SwiftUI: 6
 - AI vision models: 4
 - Microsoft Edge: 4
-- wxPython: 4
 - FFmpeg: 3
 - Hyper-V: 3
 - WPF: 3
@@ -166,8 +166,8 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
-- GitHub: 101
-- Developer website: 81
+- GitHub: 104
+- Developer website: 84
 - App Store: 11
 - NVDA Community Add-ons: 2
 - Google Play: 1
@@ -182,12 +182,12 @@ Developers with three or more apps here, most first.
 - [Andre "Onj" Louis](#by-dev-louis): 26
 - [Kelly Ford](#by-dev-ford): 14
 - [Jamal Mazrui](#by-dev-mazrui): 12
+- [Jeff Bishop](#by-dev-bishop): 8
+- [Taylor Arndt](#by-dev-arndt): 7
 - [Brandon Bracey](#by-dev-bracey): 7
 - [Tony Gebhard](#by-dev-gebhard): 7
 - [Quin Gillespie](#by-dev-gillespie): 6
 - [James "Jamie" Teh](#by-dev-teh): 6
-- [Taylor Arndt](#by-dev-arndt): 5
-- [Jeff Bishop](#by-dev-bishop): 4
 - [Joseph Lee](#by-dev-jlee): 4
 - [Luke Leiby](#by-dev-leiby): 4
 - [Tony Malykh](#by-dev-malykh): 4
@@ -1381,6 +1381,16 @@ A Markdown reader for reviewing the long plans written by AI coding tools, with 
 - Developer: [André Polykanine][dev-polykanine]
 - Platform: Windows
 
+### [podHarvest][podharvest] {#podharvest}
+
+Saves podcast episodes as readable files and transcribes their audio on your own computer, with no cloud services.
+
+- Available from: GitHub
+- Category: [Media and listening](#category-media-and-listening)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+- Tech: Python, wxPython
+
 ### [PortableApps Sync][portableapps-sync] {#portableapps-sync}
 
 Keeps the apps in several PortableApps installations aligned, finding the most recently updated copy, previewing changes, and syncing after updates finish.
@@ -1449,12 +1459,40 @@ A screen-reader-first writing environment that reads and writes nearly every doc
 - Platform: macOS, Windows
 - Tech: Local AI model
 
+### [Quill Converter][quill-converter] {#quill-converter}
+
+Converts audio and video files from one format to another on your own computer, built for screen reader users.
+
+- Available from: Developer website
+- Category: [Audio and video production](#category-audio-and-video-production)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+
+### [Quill Lite][quill-lite] {#quill-lite}
+
+A small text editor that speaks the result of each command, with optional AI help, picture description, and dictation that stays on your computer.
+
+- Available from: Developer website
+- Category: [Documents and reading](#category-documents-and-reading)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+- Tech: AI service (OpenAI)
+
 ### [Quill Radio][quill-radio] {#quill-radio}
 
 A screen-reader-first internet radio player for every ACB Media stream plus tens of thousands of stations worldwide.
 
 - Available from: Developer website
 - Category: [Media and listening](#category-media-and-listening)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+
+### [Quill Weather][quill-weather] {#quill-weather}
+
+A weather companion that reads current conditions and forecasts and watches saved places for official alerts, with keyboard, speech, and braille support.
+
+- Available from: Developer website
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
 - Developer: [Jeff Bishop][dev-bishop]
 - Platform: Windows
 
@@ -2122,6 +2160,26 @@ Five word games, fifty typing lessons, a talking dictionary, and a journal for b
 - Developer: [Tony Gebhard][dev-gebhard]
 - Platform: Windows
 
+### [wx-accessible-grid][wx-accessible-grid] {#wx-accessible-grid}
+
+A wxPython data-entry grid built on each system's native table control, so screen readers can move through its rows and cells.
+
+- Available from: GitHub
+- Category: [Developer tools and libraries](#category-developer-tools-and-libraries)
+- Developer: [Taylor Arndt][dev-arndt]
+- Platform: Linux, macOS, Windows
+- Tech: Python, wxPython
+
+### [wx-accessible-menubar][wx-accessible-menubar] {#wx-accessible-menubar}
+
+Keeps the menu bars of wxPython apps reachable from the keyboard with NVDA and JAWS, even while an embedded web view has focus.
+
+- Available from: GitHub
+- Category: [Developer tools and libraries](#category-developer-tools-and-libraries)
+- Developer: [Taylor Arndt][dev-arndt]
+- Platform: Windows
+- Tech: Python, wxPython
+
 ### [wx-accessible-webview][wx-accessible-webview] {#wx-accessible-webview}
 
 Makes web views embedded in Python desktop apps report correctly to screen readers such as JAWS and NVDA.
@@ -2309,7 +2367,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [YouTube JAWS Scripts](#dlee-youtube), Doug Lee
 - [Zoom Professional Scripts](#zoom-meetings), Hartgen
 
-### Linux (16 apps) {#platform-linux}
+### Linux (17 apps) {#platform-linux}
 
 - [AccessKit](#accesskit), Campbell
 - [BlindFB](#blindfb), Bracey
@@ -2327,8 +2385,9 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [scrfix](#dlee-scrfix), Doug Lee
 - [tdsr](#tdsr), Spivey
 - [TTCom](#ttcom), Doug Lee
+- [wx-accessible-grid](#wx-accessible-grid), Arndt
 
-### macOS (32 apps) {#platform-macos}
+### macOS (33 apps) {#platform-macos}
 
 - [AccessKit](#accesskit), Campbell
 - [AccessTerm](#accessterm), Meloy
@@ -2362,6 +2421,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [TTCom](#ttcom), Doug Lee
 - [TweeseCake](#tweesecake), Stirland
 - [VAL: Voice, Alarm & Chimes](#val), Williams
+- [wx-accessible-grid](#wx-accessible-grid), Arndt
 
 ### NVDA (27 apps) {#platform-nvda}
 
@@ -2424,7 +2484,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (83 apps) {#platform-windows}
+### Windows (89 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
@@ -2476,13 +2536,17 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [NVGT](#nvgt), Tupy
 - [Paperback](#paperback), Gillespie
 - [PlanCake](#plancake), Polykanine
+- [podHarvest](#podharvest), Bishop
 - [PortableApps Sync](#portableapps-sync), Louis
 - [The Prompt Vault](#prompt-vault), Gebhard
 - [QRead](#qread), Toth
 - [QuickCalc](#quickcalc), Ford
 - [QuickMail](#quickmail), Ford
 - [Quill](#quill), Bishop and Arndt
+- [Quill Converter](#quill-converter), Bishop
+- [Quill Lite](#quill-lite), Bishop
 - [Quill Radio](#quill-radio), Bishop
+- [Quill Weather](#quill-weather), Bishop
 - [Ramblio](#ramblio), Stirland
 - [Remote Incident Manager](#rim), Campbell
 - [RSS Quick](#rss-quick), Ford
@@ -2508,6 +2572,8 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [What Was That](#what-was-that), Leiby
 - [Word Champion](#word-champion), Gebhard
+- [wx-accessible-grid](#wx-accessible-grid), Arndt
+- [wx-accessible-menubar](#wx-accessible-menubar), Arndt
 - [wx-accessible-webview](#wx-accessible-webview), Arndt
 
 ## Apps by Category {#apps-by-category}
@@ -2533,7 +2599,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Seeing AI](#seeing-ai), Shaikh
 - [Vision AI Assistant](#vision-ai-assistant), Lovely
 
-### Audio and video production (18 apps) {#category-audio-and-video-production}
+### Audio and video production (19 apps) {#category-audio-and-video-production}
 
 - [AllToMidi](#alltomidi), Louis
 - [App2Clap](#app2clap), Teh
@@ -2548,6 +2614,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Native Serials](#native-serials), Louis
 - [NVDA Composer](#nvda-composer), Louis
 - [OSARA](#osara), Teh
+- [Quill Converter](#quill-converter), Bishop
 - [ReaKontrol](#reakontrol), Teh
 - [TG Drop Deck](#tg-drop-deck), Gebhard
 - [TG Spaces](#tg-spaces), Gebhard
@@ -2573,7 +2640,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [TweeseCake](#tweesecake), Stirland
 - [Zerogram](#zerogram), Karaca
 
-### Developer tools and libraries (15 apps) {#category-developer-tools-and-libraries}
+### Developer tools and libraries (17 apps) {#category-developer-tools-and-libraries}
 
 - [AccDC API](#accdc), Garaventa
 - [AccDC Technical Style Guide](#tsg), Garaventa
@@ -2589,9 +2656,11 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [scrfix](#dlee-scrfix), Doug Lee
 - [Swift Agents](#swift-agent-team), Arndt
 - [vmtest](#vmtest), Ford
+- [wx-accessible-grid](#wx-accessible-grid), Arndt
+- [wx-accessible-menubar](#wx-accessible-menubar), Arndt
 - [wx-accessible-webview](#wx-accessible-webview), Arndt
 
-### Documents and reading (11 apps) {#category-documents-and-reading}
+### Documents and reading (12 apps) {#category-documents-and-reading}
 
 - [2htm](#app-2htm), Mazrui
 - [bookFido](#bookfido), Mazrui
@@ -2601,6 +2670,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [PlanCake](#plancake), Polykanine
 - [QRead](#qread), Toth
 - [Quill](#quill), Bishop and Arndt
+- [Quill Lite](#quill-lite), Bishop
 - [RSS Quick](#rss-quick), Ford
 - [ScanMaster](#scanmaster), Moodley
 - [TG Imprint](#tg-imprint), Gebhard
@@ -2640,7 +2710,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [nvgt-bridge](#nvgt-bridge), Gillespie
 - [Survive the Wild](#survive-the-wild), Tupy
 
-### Media and listening (11 apps) {#category-media-and-listening}
+### Media and listening (12 apps) {#category-media-and-listening}
 
 - [ACB Link](#acb-link), Doise
 - [BlindRadio](#blindradio), Bracey
@@ -2650,11 +2720,12 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [FM-DX Servers Lister](#fmdx-servers-lister), Dash
 - [Mini Load](#mini-load), Dash
 - [News Fusion](#news-fusion), Louis
+- [podHarvest](#podharvest), Bishop
 - [Quill Radio](#quill-radio), Bishop
 - [Sports Scores](#sports-scores), Ford
 - [SpotKeys](#spotkeys), Leiby
 
-### Productivity and daily living (16 apps) {#category-productivity-and-daily-living}
+### Productivity and daily living (17 apps) {#category-productivity-and-daily-living}
 
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [Budget Tracker](#budget-tracker), Huffman
@@ -2665,6 +2736,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [NFB 2026 Convention Web App](#nfb26), Meddaugh
 - [The Prompt Vault](#prompt-vault), Gebhard
 - [QuickCalc](#quickcalc), Ford
+- [Quill Weather](#quill-weather), Bishop
 - [ReVision Fitness](#revision-fitness), Merren
 - [Start Testing](#start-testing), Arndt
 - [Time Zone Teller](#time-zone-teller), Leiby
@@ -2770,20 +2842,26 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [GitHub Downloader](#github-downloader)
 
-### [Taylor Arndt][dev-arndt] (5 apps) {#by-dev-arndt}
+### [Taylor Arndt][dev-arndt] (7 apps) {#by-dev-arndt}
 
 - [Accessibility Agents](#accessibility-agents)
 - [Quill](#quill)
 - [Start Testing](#start-testing)
 - [Swift Agents](#swift-agent-team)
+- [wx-accessible-grid](#wx-accessible-grid)
+- [wx-accessible-menubar](#wx-accessible-menubar)
 - [wx-accessible-webview](#wx-accessible-webview)
 
-### [Jeff Bishop][dev-bishop] (4 apps) {#by-dev-bishop}
+### [Jeff Bishop][dev-bishop] (8 apps) {#by-dev-bishop}
 
 - [Accessibility Agents](#accessibility-agents)
 - [GLOW Accessibility Toolkit](#glow)
+- [podHarvest](#podharvest)
 - [Quill](#quill)
+- [Quill Converter](#quill-converter)
+- [Quill Lite](#quill-lite)
 - [Quill Radio](#quill-radio)
+- [Quill Weather](#quill-weather)
 
 ### [John Boyer][dev-boyer] (2 apps) {#by-dev-boyer}
 
@@ -3111,6 +3189,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [github-downloader]: https://github.com/GianlucaApollaro/Github-Downloader
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
+[podharvest]: https://github.com/Community-Access/podharvest
+[quill-converter]: https://quillforall.org/converter.html
+[quill-lite]: https://quillforall.org/quilllite.html
+[quill-weather]: https://quillforall.org/weather/
 [scanmaster]: https://github.com/DeenadayalanMoodley/ScanMaster-releases/releases
 [tsg]: https://github.com/WhatSock/tsg
 [accessibility-agents]: https://github.com/Community-Access/accessibility-agents
@@ -3204,6 +3286,8 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [wayaround]: https://apps.apple.com/us/app/wayaround-tag-and-scan/id1294361140
 [weatherfast]: https://apps.apple.com/us/app/weather-fast/id6757891543
 [windows-app-essentials]: https://github.com/josephsl/wintenApps
+[wx-accessible-grid]: https://github.com/Community-Access/wx-accessible-grid
+[wx-accessible-menubar]: https://github.com/Community-Access/wx-accessible-menubar
 [wx-accessible-webview]: https://github.com/Community-Access/wx-accessible-webview
 [zedit]: https://apps.apple.com/us/app/zedit/id6768833999
 [zerogram]: https://apps.apple.com/us/app/zerogram/id6792581455
