@@ -94,9 +94,9 @@ Most first; each app has one category.
 - [Developer tools and libraries](#category-developer-tools-and-libraries): 17
 - [Productivity and daily living](#category-productivity-and-daily-living): 17
 - [Files and system utilities](#category-files-and-system-utilities): 16
+- [Media and listening](#category-media-and-listening): 13
 - [Screen readers and speech](#category-screen-readers-and-speech): 13
 - [Documents and reading](#category-documents-and-reading): 12
-- [Media and listening](#category-media-and-listening): 13
 - [Communication](#category-communication): 9
 - [Accessibility testing and remediation](#category-accessibility-testing-and-remediation): 7
 - [AI and visual assistance](#category-ai-and-visual-assistance): 6
