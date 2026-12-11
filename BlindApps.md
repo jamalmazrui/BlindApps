@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 206 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 208 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.20.0"
+version: "v1.21.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -21,7 +21,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-This directory lists 206 apps and tools made by 50 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 208 apps and tools made by 51 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -47,17 +47,17 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 206 apps from 50 developers, an average of 4.1 apps per developer (median 2). Of these, 22 developers have one app each; the most prolific are listed below.
+The directory holds 208 apps from 51 developers, an average of 4.1 apps per developer (median 2). Of these, 23 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
 - Windows only: 57 apps.
-- More than one platform: 50 apps.
+- More than one platform: 51 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
-- Linux, macOS, and Windows together: 14 apps.
-- Desktop (Linux, macOS, or Windows): 99 apps.
+- Linux, macOS, and Windows together: 15 apps.
+- Desktop (Linux, macOS, or Windows): 101 apps.
 - Phone or tablet (Android or iOS): 27 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
@@ -67,13 +67,13 @@ A platform is the kind of place an app runs: an operating system, the web, a dev
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 91
+- [Windows](#platform-windows): 92
 - [JAWS](#platform-jaws): 44
-- [macOS](#platform-macos): 35
+- [macOS](#platform-macos): 37
 - [NVDA](#platform-nvda): 27
 - [iOS](#platform-ios): 21
 - [Web](#platform-web): 19
-- [Linux](#platform-linux): 17
+- [Linux](#platform-linux): 18
 - [Android](#platform-android): 14
 - [Claude Code](#platform-claude-code): 5
 - [GitHub Copilot](#platform-github-copilot): 2
@@ -91,9 +91,9 @@ Most first; each app has one category.
 
 - [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts): 62
 - [Audio and video production](#category-audio-and-video-production): 20
+- [Productivity and daily living](#category-productivity-and-daily-living): 18
 - [Developer tools and libraries](#category-developer-tools-and-libraries): 17
-- [Productivity and daily living](#category-productivity-and-daily-living): 17
-- [Files and system utilities](#category-files-and-system-utilities): 16
+- [Files and system utilities](#category-files-and-system-utilities): 17
 - [Media and listening](#category-media-and-listening): 13
 - [Screen readers and speech](#category-screen-readers-and-speech): 13
 - [Documents and reading](#category-documents-and-reading): 12
@@ -113,15 +113,15 @@ From the Tech field, where "(to build)" marks an AI used to make the app rather 
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 162 of the 206 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 164 of the 208 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
-- Python: 41
+- Python: 42
 - C#: 13
+- Swift: 9
+- JavaScript: 8
 - Rust: 8
-- Swift: 8
 - C++: 7
-- JavaScript: 7
 - HTML: 5
 - CSS: 3
 - PowerShell: 3
@@ -139,10 +139,10 @@ Counted from the Tech field, which is filled in for 162 of the 206 apps; an app 
 Engines, frameworks, and services from the Tech field that appear in two or more apps. Most first.
 
 - Claude (to build): 19
+- SwiftUI: 7
 - wxPython: 7
 - .NET Framework: 7
 - AI (to build): 6
-- SwiftUI: 6
 - AI vision models: 4
 - Microsoft Edge: 4
 - FFmpeg: 3
@@ -159,6 +159,7 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 - ElevenLabs AI: 2
 - Markdown agent files: 2
 - Microsoft Office: 2
+- Node.js: 2
 - Progressive web app: 2
 - Tolk: 2
 
@@ -166,7 +167,7 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
-- GitHub: 106
+- GitHub: 108
 - Developer website: 84
 - App Store: 11
 - NVDA Community Add-ons: 2
@@ -186,7 +187,7 @@ Developers with three or more apps here, most first.
 - [Taylor Arndt](#by-dev-arndt): 7
 - [Brandon Bracey](#by-dev-bracey): 7
 - [Tony Gebhard](#by-dev-gebhard): 7
-- [Quin Gillespie](#by-dev-gillespie): 6
+- [Quin Gillespie](#by-dev-gillespie): 7
 - [James "Jamie" Teh](#by-dev-teh): 6
 - [Joseph Lee](#by-dev-jlee): 4
 - [Luke Leiby](#by-dev-leiby): 4
@@ -348,6 +349,16 @@ A free audio guide to the fifty US states, the District of Columbia, and five te
 - Developer: [Tony Gebhard][dev-gebhard]
 - Platform: Windows
 - Tech: Windows speech (SAPI)
+
+### [Anova Oven Bridge][anova-oven-bridge] {#anova-oven-bridge}
+
+An unofficial open-source tool that runs an Anova Precision Oven 2.0 from a terminal, a script, Home Assistant or an AI assistant, answering every command with one line of text saying what the oven confirmed.
+
+- Available from: GitHub
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developer: [Sina Bahram][dev-bahram]
+- Platform: Linux, macOS, Windows
+- Tech: JavaScript, Node.js, Python
 
 ### [Apollo II for NVDA][apollo-ii-nvda] {#apollo-ii-nvda}
 
@@ -1099,6 +1110,16 @@ A catalog of fully accessible audio games, including LWorks Arcade, Pigeon Panic
 - Platform: Web, Windows
 
 ## M {#letter-m}
+
+### [MacDirStat][macdirstat] {#macdirstat}
+
+A small disk-usage app for the Mac, in the spirit of WinDirStat, that scans a drive and lists everything on it in a tree sorted by size, working well with VoiceOver.
+
+- Available from: GitHub
+- Category: [Files and system utilities](#category-files-and-system-utilities)
+- Developer: [Quin Gillespie][dev-gillespie]
+- Platform: macOS
+- Tech: Swift, SwiftUI
 
 ### [MicroSIP JAWS Scripts][dlee-microsip] {#dlee-microsip}
 
@@ -2388,9 +2409,10 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [YouTube JAWS Scripts](#dlee-youtube), Doug Lee
 - [Zoom Professional Scripts](#zoom-meetings), Hartgen
 
-### Linux (17 apps) {#platform-linux}
+### Linux (18 apps) {#platform-linux}
 
 - [AccessKit](#accesskit), Campbell
+- [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [BlindFB](#blindfb), Bracey
 - [BlindRadio](#blindradio), Bracey
 - [BlindRSS](#blindrss), Bracey
@@ -2408,10 +2430,11 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [TTCom](#ttcom), Doug Lee
 - [wx-accessible-grid](#wx-accessible-grid), Arndt
 
-### macOS (35 apps) {#platform-macos}
+### macOS (37 apps) {#platform-macos}
 
 - [AccessKit](#accesskit), Campbell
 - [AccessTerm](#accessterm), Meloy
+- [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [AVM (Accessible Virtual Machine)](#avm), Meloy
 - [BlindFB](#blindfb), Bracey
 - [BlindRadio](#blindradio), Bracey
@@ -2427,6 +2450,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [GHManage](#ghmanage), Ford
 - [Image Description Toolkit](#image-description-toolkit), Ford
 - [Liblouis](#liblouis), Boyer
+- [MacDirStat](#macdirstat), Gillespie
 - [Native Serials](#native-serials), Louis
 - [NVGT](#nvgt), Tupy
 - [Paperback](#paperback), Gillespie
@@ -2507,13 +2531,14 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (91 apps) {#platform-windows}
+### Windows (92 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
 - [AccessKit](#accesskit), Campbell
 - [AllToMidi](#alltomidi), Louis
 - [American Explorer](#american-explorer), Gebhard
+- [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [App2Clap](#app2clap), Teh
 - [audio-demo and sr-test](#audio-demo), Ford
 - [Audir (Audio Director Manager)](#dlee-audir), Doug Lee
@@ -2708,7 +2733,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [TifloAcosta App](#tifloacosta-app), Acosta
 - [Word Champion](#word-champion), Gebhard
 
-### Files and system utilities (16 apps) {#category-files-and-system-utilities}
+### Files and system utilities (17 apps) {#category-files-and-system-utilities}
 
 - [AVM (Accessible Virtual Machine)](#avm), Meloy
 - [BatCon](#batcon), Mazrui
@@ -2716,6 +2741,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [FileDentify](#filedentify), Louis
 - [FileDir](#filedir), Mazrui
 - [Hyper-V Manage](#hyperv-manage), Ford
+- [MacDirStat](#macdirstat), Gillespie
 - [NVDA Sync](#nvda-sync), Louis
 - [Parallels Manager](#parallels-manager), Ford
 - [PortableApps Sync](#portableapps-sync), Louis
@@ -2752,8 +2778,9 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [SpotKeys](#spotkeys), Leiby
 - [StreamSift](#streamsift), Louis
 
-### Productivity and daily living (17 apps) {#category-productivity-and-daily-living}
+### Productivity and daily living (18 apps) {#category-productivity-and-daily-living}
 
+- [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [Budget Tracker](#budget-tracker), Huffman
 - [CAPTCHA Be Gone](#captcha-be-gone), Toth
@@ -2879,6 +2906,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [wx-accessible-menubar](#wx-accessible-menubar)
 - [wx-accessible-webview](#wx-accessible-webview)
 
+### [Sina Bahram][dev-bahram] (1 app) {#by-dev-bahram}
+
+- [Anova Oven Bridge](#anova-oven-bridge)
+
 ### [Toni Barth][dev-barth] (1 app) {#by-dev-barth}
 
 - [RABBIT](#rabbit)
@@ -2975,11 +3006,12 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [TG Spaces](#tg-spaces)
 - [Word Champion](#word-champion)
 
-### [Quin Gillespie][dev-gillespie] (6 apps) {#by-dev-gillespie}
+### [Quin Gillespie][dev-gillespie] (7 apps) {#by-dev-gillespie}
 
 - [Codestats](#codestats)
 - [evvdroid](#evvdroid)
 - [Fedra](#fedra)
+- [MacDirStat](#macdirstat)
 - [nvgt-bridge](#nvgt-bridge)
 - [Paperback](#paperback)
 - [taskmon](#taskmon)
@@ -3217,10 +3249,12 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [VAL: Voice, Alarm & Chimes](#val)
 
+[anova-oven-bridge]: https://github.com/sinabahram/anova-oven-bridge
 [app-2htm]: https://github.com/JamalMazrui/2htm
 [github-downloader]: https://github.com/GianlucaApollaro/Github-Downloader
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
+[macdirstat]: https://github.com/trypsynth/MacDirStat
 [podharvest]: https://github.com/Community-Access/podharvest
 [quill-converter]: https://quillforall.org/converter.html
 [quill-lite]: https://quillforall.org/quilllite.html
@@ -3427,6 +3461,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-adams]: https://jamalmazrui.github.io/BlindDevelopers/#dev-adams
 [dev-apollaro]: https://jamalmazrui.github.io/BlindDevelopers/#dev-apollaro
 [dev-arndt]: https://jamalmazrui.github.io/BlindDevelopers/#dev-arndt
+[dev-bahram]: https://jamalmazrui.github.io/BlindDevelopers/#dev-bahram
 [dev-barth]: https://jamalmazrui.github.io/BlindDevelopers/#dev-barth
 [dev-bishop]: https://jamalmazrui.github.io/BlindDevelopers/#dev-bishop
 [dev-boyer]: https://jamalmazrui.github.io/BlindDevelopers/#dev-boyer

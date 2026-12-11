@@ -1,6 +1,6 @@
 # Blind Apps
 
-A Directory of 206 Apps and Tools Created by Developers Who Are Blind or Have Low Vision
+A Directory of 208 Apps and Tools Created by Developers Who Are Blind or Have Low Vision
 
 Read the full guide as a web page at https://jamalmazrui.github.io/BlindApps/
 
