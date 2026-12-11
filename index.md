@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 214 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 216 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.23.0"
+version: "v1.24.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -21,7 +21,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-This directory lists 214 apps and tools made by 51 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 216 apps and tools made by 51 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -47,17 +47,17 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 214 apps from 51 developers, an average of 4.2 apps per developer (median 2). Of these, 23 developers have one app each; the most prolific are listed below.
+The directory holds 216 apps from 51 developers, an average of 4.2 apps per developer (median 2). Of these, 23 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
-- Windows only: 63 apps.
+- Windows only: 65 apps.
 - More than one platform: 51 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
 - Linux, macOS, and Windows together: 15 apps.
-- Desktop (Linux, macOS, or Windows): 107 apps.
+- Desktop (Linux, macOS, or Windows): 109 apps.
 - Phone or tablet (Android or iOS): 27 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
@@ -67,7 +67,7 @@ A platform is the kind of place an app runs: an operating system, the web, a dev
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 98
+- [Windows](#platform-windows): 100
 - [JAWS](#platform-jaws): 44
 - [macOS](#platform-macos): 37
 - [NVDA](#platform-nvda): 27
@@ -91,8 +91,8 @@ Most first; each app has one category.
 
 - [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts): 62
 - [Audio and video production](#category-audio-and-video-production): 21
-- [Productivity and daily living](#category-productivity-and-daily-living): 20
-- [Developer tools and libraries](#category-developer-tools-and-libraries): 17
+- [Productivity and daily living](#category-productivity-and-daily-living): 21
+- [Developer tools and libraries](#category-developer-tools-and-libraries): 18
 - [Files and system utilities](#category-files-and-system-utilities): 17
 - [Media and listening](#category-media-and-listening): 15
 - [Documents and reading](#category-documents-and-reading): 13
@@ -113,7 +113,7 @@ From the Tech field, where "(to build)" marks an AI used to make the app rather 
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 165 of the 214 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 165 of the 216 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
 - Python: 42
@@ -168,7 +168,7 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
 - GitHub: 108
-- Developer website: 90
+- Developer website: 92
 - App Store: 11
 - NVDA Community Add-ons: 2
 - Google Play: 1
@@ -181,7 +181,7 @@ Developers with three or more apps here, most first.
 
 - [Doug Lee](#by-dev-dlee): 47
 - [Andre "Onj" Louis](#by-dev-louis): 27
-- [Jeff Bishop](#by-dev-bishop): 14
+- [Jeff Bishop](#by-dev-bishop): 16
 - [Kelly Ford](#by-dev-ford): 14
 - [Jamal Mazrui](#by-dev-mazrui): 12
 - [Taylor Arndt](#by-dev-arndt): 7
@@ -1498,6 +1498,15 @@ Converts audio and video files from one format to another on your own computer, 
 - Developer: [Jeff Bishop][dev-bishop]
 - Platform: Windows
 
+### [Quill GitHub][quill-github] {#quill-github}
+
+A GitHub workbench for Windows built for screen reader users, with a navigator tree, item lists, details and properties, for issues, pull requests, code and discussions, inside QUILL or as an app of its own.
+
+- Available from: Developer website
+- Category: [Developer tools and libraries](#category-developer-tools-and-libraries)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+
 ### [Quill Inkwell][quill-inkwell] {#quill-inkwell}
 
 Expands abbreviations in every Windows program: type a short word, press Space, and it becomes a saved phrase, address, signature or template, from the same library QUILL's editor uses.
@@ -1566,6 +1575,15 @@ Types what you say into the program you are using, such as Outlook, a browser fo
 ### [Quill Weather][quill-weather] {#quill-weather}
 
 A weather companion that reads current conditions and forecasts and watches saved places for official alerts, with keyboard, speech, and braille support.
+
+- Available from: Developer website
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+
+### [QuillPress][quillpress] {#quillpress}
+
+A WordPress workbench for Windows built for screen reader users: connect a site, write and publish posts and pages, and manage media, comments, forms and plugin content, inside QUILL or as an app of its own.
 
 - Available from: Developer website
 - Category: [Productivity and daily living](#category-productivity-and-daily-living)
@@ -2586,7 +2604,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (98 apps) {#platform-windows}
+### Windows (100 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
@@ -2648,6 +2666,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Quill](#quill), Bishop and Arndt
 - [Quill Cast](#quill-cast), Bishop
 - [Quill Converter](#quill-converter), Bishop
+- [Quill GitHub](#quill-github), Bishop
 - [Quill Inkwell](#quill-inkwell), Bishop
 - [Quill Lite](#quill-lite), Bishop
 - [Quill Media Player](#quill-media-player), Bishop
@@ -2656,6 +2675,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Quill Studio](#quill-studio), Bishop
 - [Quill Transcribe](#quill-transcribe), Bishop
 - [Quill Weather](#quill-weather), Bishop
+- [QuillPress](#quillpress), Bishop
 - [RABBIT](#rabbit), Barth
 - [Ramblio](#ramblio), Stirland
 - [Remote Incident Manager](#rim), Campbell
@@ -2753,7 +2773,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [TweeseCake](#tweesecake), Stirland
 - [Zerogram](#zerogram), Karaca
 
-### Developer tools and libraries (17 apps) {#category-developer-tools-and-libraries}
+### Developer tools and libraries (18 apps) {#category-developer-tools-and-libraries}
 
 - [AccDC API](#accdc), Garaventa
 - [AccDC Technical Style Guide](#tsg), Garaventa
@@ -2766,6 +2786,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [GitHub Downloader](#github-downloader), Apollaro
 - [HomerDev](#homerdev), Mazrui
 - [Iridium](#iridium), Polykanine
+- [Quill GitHub](#quill-github), Bishop
 - [scrfix](#dlee-scrfix), Doug Lee
 - [Swift Agents](#swift-agent-team), Arndt
 - [vmtest](#vmtest), Ford
@@ -2843,7 +2864,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [SpotKeys](#spotkeys), Leiby
 - [StreamSift](#streamsift), Louis
 
-### Productivity and daily living (20 apps) {#category-productivity-and-daily-living}
+### Productivity and daily living (21 apps) {#category-productivity-and-daily-living}
 
 - [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
@@ -2858,6 +2879,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Quill Inkwell](#quill-inkwell), Bishop
 - [Quill Transcribe](#quill-transcribe), Bishop
 - [Quill Weather](#quill-weather), Bishop
+- [QuillPress](#quillpress), Bishop
 - [ReVision Fitness](#revision-fitness), Merren
 - [Start Testing](#start-testing), Arndt
 - [Time Zone Teller](#time-zone-teller), Leiby
@@ -2981,7 +3003,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [RABBIT](#rabbit)
 
-### [Jeff Bishop][dev-bishop] (14 apps) {#by-dev-bishop}
+### [Jeff Bishop][dev-bishop] (16 apps) {#by-dev-bishop}
 
 - [Accessibility Agents](#accessibility-agents)
 - [GLOW Accessibility Toolkit](#glow)
@@ -2989,6 +3011,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Quill](#quill)
 - [Quill Cast](#quill-cast)
 - [Quill Converter](#quill-converter)
+- [Quill GitHub](#quill-github)
 - [Quill Inkwell](#quill-inkwell)
 - [Quill Lite](#quill-lite)
 - [Quill Media Player](#quill-media-player)
@@ -2997,6 +3020,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Quill Studio](#quill-studio)
 - [Quill Transcribe](#quill-transcribe)
 - [Quill Weather](#quill-weather)
+- [QuillPress](#quillpress)
 
 ### [John Boyer][dev-boyer] (2 apps) {#by-dev-boyer}
 
@@ -3331,6 +3355,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [podharvest]: https://github.com/Community-Access/podharvest
 [quill-cast]: https://quillforall.org/docs/cast-userguide.html
 [quill-converter]: https://quillforall.org/converter.html
+[quill-github]: https://quillforall.org/docs/quillgithub-userguide.html
 [quill-inkwell]: https://quillforall.org/docs/inkwell-userguide.html
 [quill-lite]: https://quillforall.org/quilllite.html
 [quill-media-player]: https://quillforall.org/docs/player-userguide.html
@@ -3338,6 +3363,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [quill-studio]: https://quillforall.org/docs/studio-userguide.html
 [quill-transcribe]: https://quillforall.org/docs/transcribe-userguide.html
 [quill-weather]: https://quillforall.org/weather/
+[quillpress]: https://quillforall.org/docs/quillpress-userguide.html
 [rabbit]: https://github.com/Timtam/rabbit
 [scanmaster]: https://github.com/DeenadayalanMoodley/ScanMaster-releases/releases
 [streamsift]: https://github.com/OnjLouis/StreamSift
