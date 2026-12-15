@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 216 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 217 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.24.0"
+version: "v1.25.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -19,9 +19,11 @@ keywords:
   - VoiceOver
 ---
 
+Version 1.25.0, December 2026
+
 ## Introduction {#introduction}
 
-This directory lists 216 apps and tools made by 51 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 217 apps and tools made by 51 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -47,17 +49,17 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 216 apps from 51 developers, an average of 4.2 apps per developer (median 2). Of these, 23 developers have one app each; the most prolific are listed below.
+The directory holds 217 apps from 51 developers, an average of 4.3 apps per developer (median 2). Of these, 23 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
-- Windows only: 65 apps.
+- Windows only: 66 apps.
 - More than one platform: 51 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
 - Linux, macOS, and Windows together: 15 apps.
-- Desktop (Linux, macOS, or Windows): 109 apps.
+- Desktop (Linux, macOS, or Windows): 110 apps.
 - Phone or tablet (Android or iOS): 27 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
@@ -67,7 +69,7 @@ A platform is the kind of place an app runs: an operating system, the web, a dev
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 100
+- [Windows](#platform-windows): 101
 - [JAWS](#platform-jaws): 44
 - [macOS](#platform-macos): 37
 - [NVDA](#platform-nvda): 27
@@ -90,8 +92,8 @@ Most first; an app on several platforms counts once for each.
 Most first; each app has one category.
 
 - [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts): 62
+- [Productivity and daily living](#category-productivity-and-daily-living): 22
 - [Audio and video production](#category-audio-and-video-production): 21
-- [Productivity and daily living](#category-productivity-and-daily-living): 21
 - [Developer tools and libraries](#category-developer-tools-and-libraries): 18
 - [Files and system utilities](#category-files-and-system-utilities): 17
 - [Media and listening](#category-media-and-listening): 15
@@ -113,10 +115,10 @@ From the Tech field, where "(to build)" marks an AI used to make the app rather 
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 165 of the 216 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 166 of the 217 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
-- Python: 42
+- Python: 43
 - C#: 13
 - Swift: 9
 - JavaScript: 8
@@ -139,8 +141,8 @@ Counted from the Tech field, which is filled in for 165 of the 216 apps; an app 
 Engines, frameworks, and services from the Tech field that appear in two or more apps. Most first.
 
 - Claude (to build): 19
+- wxPython: 8
 - SwiftUI: 7
-- wxPython: 7
 - .NET Framework: 7
 - AI (to build): 6
 - AI vision models: 4
@@ -167,7 +169,7 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
-- GitHub: 108
+- GitHub: 109
 - Developer website: 92
 - App Store: 11
 - NVDA Community Add-ons: 2
@@ -181,7 +183,7 @@ Developers with three or more apps here, most first.
 
 - [Doug Lee](#by-dev-dlee): 47
 - [Andre "Onj" Louis](#by-dev-louis): 27
-- [Jeff Bishop](#by-dev-bishop): 16
+- [Jeff Bishop](#by-dev-bishop): 17
 - [Kelly Ford](#by-dev-ford): 14
 - [Jamal Mazrui](#by-dev-mazrui): 12
 - [Taylor Arndt](#by-dev-arndt): 7
@@ -1382,6 +1384,16 @@ A private AI assistant that chats, transcribes audio, and recognizes text in ima
 - Developer: [Michael Doise][dev-doise]
 - Platform: iOS, macOS
 - Tech: On-device AI
+
+### [Perspective Meetings for Windows][perspective-meetings-windows] {#perspective-meetings-windows}
+
+Keeps meeting links in folders you name, with a local calendar, reminders and a Join command, and works with iCloud calendars and contacts, all from the keyboard and a screen reader.
+
+- Available from: GitHub
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+- Tech: Python, wxPython
 
 ### [Phonon][phonon] {#phonon}
 
@@ -2604,7 +2616,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (100 apps) {#platform-windows}
+### Windows (101 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
@@ -2656,6 +2668,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [NVDA Sync](#nvda-sync), Louis
 - [NVGT](#nvgt), Tupy
 - [Paperback](#paperback), Gillespie
+- [Perspective Meetings for Windows](#perspective-meetings-windows), Bishop
 - [PlanCake](#plancake), Polykanine
 - [podHarvest](#podharvest), Bishop
 - [PortableApps Sync](#portableapps-sync), Louis
@@ -2864,7 +2877,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [SpotKeys](#spotkeys), Leiby
 - [StreamSift](#streamsift), Louis
 
-### Productivity and daily living (21 apps) {#category-productivity-and-daily-living}
+### Productivity and daily living (22 apps) {#category-productivity-and-daily-living}
 
 - [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
@@ -2874,6 +2887,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [DbDo](#dbdo), Mazrui
 - [Intersector](#intersector), Salsiccia
 - [NFB 2026 Convention Web App](#nfb26), Meddaugh
+- [Perspective Meetings for Windows](#perspective-meetings-windows), Bishop
 - [The Prompt Vault](#prompt-vault), Gebhard
 - [QuickCalc](#quickcalc), Ford
 - [Quill Inkwell](#quill-inkwell), Bishop
@@ -3003,10 +3017,11 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [RABBIT](#rabbit)
 
-### [Jeff Bishop][dev-bishop] (16 apps) {#by-dev-bishop}
+### [Jeff Bishop][dev-bishop] (17 apps) {#by-dev-bishop}
 
 - [Accessibility Agents](#accessibility-agents)
 - [GLOW Accessibility Toolkit](#glow)
+- [Perspective Meetings for Windows](#perspective-meetings-windows)
 - [podHarvest](#podharvest)
 - [Quill](#quill)
 - [Quill Cast](#quill-cast)
@@ -3352,6 +3367,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
 [macdirstat]: https://github.com/trypsynth/MacDirStat
+[perspective-meetings-windows]: https://github.com/Community-Access/perspective-meetings-windows
 [podharvest]: https://github.com/Community-Access/podharvest
 [quill-cast]: https://quillforall.org/docs/cast-userguide.html
 [quill-converter]: https://quillforall.org/converter.html
