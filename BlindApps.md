@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 218 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 219 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.26.0"
+version: "v1.27.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -19,11 +19,11 @@ keywords:
   - VoiceOver
 ---
 
-Version 1.26.0, December 2026
+Version 1.27.0, December 2026
 
 ## Introduction {#introduction}
 
-This directory lists 218 apps and tools made by 53 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 219 apps and tools made by 54 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -49,17 +49,17 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 218 apps from 53 developers, an average of 4.1 apps per developer (median 2). Of these, 25 developers have one app each; the most prolific are listed below.
+The directory holds 219 apps from 54 developers, an average of 4.1 apps per developer (median 2). Of these, 26 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
 - Windows only: 65 apps.
-- More than one platform: 51 apps.
+- More than one platform: 52 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
-- Linux, macOS, and Windows together: 15 apps.
-- Desktop (Linux, macOS, or Windows): 109 apps.
+- Linux, macOS, and Windows together: 16 apps.
+- Desktop (Linux, macOS, or Windows): 110 apps.
 - Phone or tablet (Android or iOS): 27 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
@@ -69,13 +69,13 @@ A platform is the kind of place an app runs: an operating system, the web, a dev
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 100
+- [Windows](#platform-windows): 101
 - [JAWS](#platform-jaws): 44
-- [macOS](#platform-macos): 37
+- [macOS](#platform-macos): 38
 - [NVDA](#platform-nvda): 27
 - [iOS](#platform-ios): 21
 - [Web](#platform-web): 21
-- [Linux](#platform-linux): 18
+- [Linux](#platform-linux): 19
 - [Android](#platform-android): 14
 - [Claude Code](#platform-claude-code): 5
 - [GitHub Copilot](#platform-github-copilot): 2
@@ -94,7 +94,7 @@ Most first; each app has one category.
 - [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts): 62
 - [Productivity and daily living](#category-productivity-and-daily-living): 22
 - [Audio and video production](#category-audio-and-video-production): 21
-- [Developer tools and libraries](#category-developer-tools-and-libraries): 18
+- [Developer tools and libraries](#category-developer-tools-and-libraries): 19
 - [Files and system utilities](#category-files-and-system-utilities): 17
 - [Media and listening](#category-media-and-listening): 15
 - [Documents and reading](#category-documents-and-reading): 13
@@ -115,10 +115,10 @@ From the Tech field, where "(to build)" marks an AI used to make the app rather 
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 167 of the 218 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 168 of the 219 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
-- Python: 42
+- Python: 43
 - C#: 13
 - JavaScript: 9
 - Swift: 9
@@ -169,7 +169,7 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
-- GitHub: 108
+- GitHub: 109
 - Developer website: 92
 - App Store: 11
 - NVDA Community Add-ons: 2
@@ -582,6 +582,16 @@ Turns a standard keyboard into a six-key braille keyboard that types Unified Eng
 - Category: [Braille and tactile](#category-braille-and-tactile)
 - Developer: [Nicholas Adams][dev-adams]
 - Platform: Windows
+
+### [BrailleR][brailler] {#brailler}
+
+An add-on package for the R statistics language that describes graphs and statistical output in text, so blind users can do statistics with a screen reader or braille display.
+
+- Available from: GitHub
+- Category: [Developer tools and libraries](#category-developer-tools-and-libraries)
+- Developer: [Jonathan Godfrey][dev-godfrey]
+- Platform: Linux, macOS, Windows
+- Tech: R, Python
 
 ### [BrowserNav][browsernav] {#browsernav}
 
@@ -2505,7 +2515,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [YouTube JAWS Scripts](#dlee-youtube), Doug Lee
 - [Zoom Professional Scripts](#zoom-meetings), Hartgen
 
-### Linux (18 apps) {#platform-linux}
+### Linux (19 apps) {#platform-linux}
 
 - [AccessKit](#accesskit), Campbell
 - [Anova Oven Bridge](#anova-oven-bridge), Bahram
@@ -2514,6 +2524,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [BlindRSS](#blindrss), Bracey
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [BrailleBlaster](#brailleblaster), Boyer
+- [BrailleR](#brailler), Godfrey
 - [Clipman](#clipman), Louis
 - [Codestats](#codestats), Gillespie
 - [DexedAccessible](#dexedaccessible), Homme
@@ -2526,7 +2537,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [TTCom](#ttcom), Doug Lee
 - [wx-accessible-grid](#wx-accessible-grid), Arndt
 
-### macOS (37 apps) {#platform-macos}
+### macOS (38 apps) {#platform-macos}
 
 - [AccessKit](#accesskit), Campbell
 - [AccessTerm](#accessterm), Meloy
@@ -2537,6 +2548,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [BlindRSS](#blindrss), Bracey
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [BrailleBlaster](#brailleblaster), Boyer
+- [BrailleR](#brailler), Godfrey
 - [Clipman](#clipman), Louis
 - [Codestats](#codestats), Gillespie
 - [DexedAccessible](#dexedaccessible), Homme
@@ -2629,7 +2641,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (100 apps) {#platform-windows}
+### Windows (101 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
@@ -2649,6 +2661,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [BrailleBlaster](#brailleblaster), Boyer
 - [BrailleKeyboard](#braillekeyboard), Adams
+- [BrailleR](#brailler), Godfrey
 - [Clipman](#clipman), Louis
 - [Codestats](#codestats), Gillespie
 - [DbDo](#dbdo), Mazrui
@@ -2799,7 +2812,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [TweeseCake](#tweesecake), Stirland
 - [Zerogram](#zerogram), Karaca
 
-### Developer tools and libraries (18 apps) {#category-developer-tools-and-libraries}
+### Developer tools and libraries (19 apps) {#category-developer-tools-and-libraries}
 
 - [AccDC API](#accdc), Garaventa
 - [AccDC Technical Style Guide](#tsg), Garaventa
@@ -2807,6 +2820,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [AccessTerm](#accessterm), Meloy
 - [audio-demo and sr-test](#audio-demo), Ford
 - [BlindTerm](#blindterm), Bracey
+- [BrailleR](#brailler), Godfrey
 - [Codestats](#codestats), Gillespie
 - [GHManage](#ghmanage), Ford
 - [GitHub Downloader](#github-downloader), Apollaro
@@ -3144,6 +3158,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Paperback](#paperback)
 - [taskmon](#taskmon)
 
+### [Jonathan Godfrey][dev-godfrey] (1 app) {#by-dev-godfrey}
+
+- [BrailleR](#brailler)
+
 ### [Glen Gordon][dev-gordon] (1 app) {#by-dev-gordon}
 
 - [JAWS](#jaws)
@@ -3386,6 +3404,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [app-2htm]: https://github.com/JamalMazrui/2htm
 [audiom]: https://audiom.net/
 [binclusive-content-studio]: https://studio.binclusive.io/signup
+[brailler]: https://github.com/ajrgodfrey/BrailleR
 [github-downloader]: https://github.com/GianlucaApollaro/Github-Downloader
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
@@ -3621,6 +3640,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-garaventa]: https://jamalmazrui.github.io/BlindDevelopers/#dev-garaventa
 [dev-gebhard]: https://jamalmazrui.github.io/BlindDevelopers/#dev-gebhard
 [dev-gillespie]: https://jamalmazrui.github.io/BlindDevelopers/#dev-gillespie
+[dev-godfrey]: https://jamalmazrui.github.io/BlindDevelopers/#dev-godfrey
 [dev-gordon]: https://jamalmazrui.github.io/BlindDevelopers/#dev-gordon
 [dev-hartgen]: https://jamalmazrui.github.io/BlindDevelopers/#dev-hartgen
 [dev-karaca]: https://jamalmazrui.github.io/BlindDevelopers/#dev-karaca
