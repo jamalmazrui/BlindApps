@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 217 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 218 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.25.0"
+version: "v1.26.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -19,11 +19,11 @@ keywords:
   - VoiceOver
 ---
 
-Version 1.25.0, December 2026
+Version 1.26.0, December 2026
 
 ## Introduction {#introduction}
 
-This directory lists 217 apps and tools made by 52 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 218 apps and tools made by 53 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -49,7 +49,7 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 217 apps from 52 developers, an average of 4.2 apps per developer (median 2). Of these, 24 developers have one app each; the most prolific are listed below.
+The directory holds 218 apps from 53 developers, an average of 4.1 apps per developer (median 2). Of these, 25 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
@@ -74,7 +74,7 @@ Most first; an app on several platforms counts once for each.
 - [macOS](#platform-macos): 37
 - [NVDA](#platform-nvda): 27
 - [iOS](#platform-ios): 21
-- [Web](#platform-web): 20
+- [Web](#platform-web): 21
 - [Linux](#platform-linux): 18
 - [Android](#platform-android): 14
 - [Claude Code](#platform-claude-code): 5
@@ -101,7 +101,7 @@ Most first; each app has one category.
 - [Screen readers and speech](#category-screen-readers-and-speech): 13
 - [Communication](#category-communication): 9
 - [Accessibility testing and remediation](#category-accessibility-testing-and-remediation): 7
-- [AI and visual assistance](#category-ai-and-visual-assistance): 6
+- [AI and visual assistance](#category-ai-and-visual-assistance): 7
 - [Games and game engines](#category-games-and-game-engines): 6
 - [Braille and tactile](#category-braille-and-tactile): 4
 - [Education and training](#category-education-and-training): 4
@@ -110,12 +110,12 @@ Most first; each app has one category.
 
 From the Tech field, where "(to build)" marks an AI used to make the app rather than one the app uses.
 
-- Using AI while it runs: 15 apps.
+- Using AI while it runs: 16 apps.
 - Built with the help of an AI: 32 apps.
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 166 of the 217 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 167 of the 218 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
 - Python: 42
@@ -173,10 +173,10 @@ Counted by each app's main link. GitHub links usually mean the source code is pu
 - Developer website: 92
 - App Store: 11
 - NVDA Community Add-ons: 2
+- Website: 2
 - Google Play: 1
 - Microsoft Store: 1
 - TestFlight beta: 1
-- Website: 1
 
 ### Most apps by one developer {#stats-developers}
 
@@ -463,6 +463,16 @@ Converts many files at once between formats -- PDF to Markdown, Word to web page
 - Developer: [Jamal Mazrui][dev-mazrui]
 - Platform: Windows
 - Tech: AI (to build), C#
+
+### [Binclusive Content Studio][binclusive-content-studio] {#binclusive-content-studio}
+
+A web app that makes audio-described versions of YouTube videos or your own video files, lets you ask about moments in a video, edit the descriptions, and export the result.
+
+- Available from: Website
+- Category: [AI and visual assistance](#category-ai-and-visual-assistance)
+- Developer: [Atakan Nalbant][dev-nalbant]
+- Platform: Web
+- Tech: Web app, AI
 
 ### [BlindFB][blindfb] {#blindfb}
 
@@ -2595,13 +2605,14 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [evvdroid](#evvdroid), Gillespie
 
-### Web (20 apps) {#platform-web}
+### Web (21 apps) {#platform-web}
 
 - [AccDC API](#accdc), Garaventa
 - [AccDC Technical Style Guide](#tsg), Garaventa
 - [ART (Accessibility Reporting Tool)](#art), Breitenfeldt
 - [Audiom](#audiom), Biggs and Toth
 - [AxSGrease](#axsgrease), Teh
+- [Binclusive Content Studio](#binclusive-content-studio), Nalbant
 - [Budget Tracker](#budget-tracker), Huffman
 - [CAPTCHA Be Gone](#captcha-be-gone), Toth
 - [The Card Place](#card-place), Ford
@@ -2735,8 +2746,9 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [GLOW Accessibility Toolkit](#glow), Bishop
 - [urlCheck](#urlcheck), Mazrui
 
-### AI and visual assistance (6 apps) {#category-ai-and-visual-assistance}
+### AI and visual assistance (7 apps) {#category-ai-and-visual-assistance}
 
+- [Binclusive Content Studio](#binclusive-content-studio), Nalbant
 - [BlindPilot for Android](#blindpilot-android), Bracey
 - [Image Description Toolkit](#image-description-toolkit), Ford
 - [Perspective Intelligence](#perspective-intelligence), Doise
@@ -3301,6 +3313,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [VoiceView](#voiceview)
 
+### [Atakan Nalbant][dev-nalbant] (1 app) {#by-dev-nalbant}
+
+- [Binclusive Content Studio](#binclusive-content-studio)
+
 ### [Ken Perry][dev-perry] (1 app) {#by-dev-perry}
 
 - [Graphiti](#graphiti)
@@ -3369,6 +3385,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [anova-oven-bridge]: https://github.com/sinabahram/anova-oven-bridge
 [app-2htm]: https://github.com/JamalMazrui/2htm
 [audiom]: https://audiom.net/
+[binclusive-content-studio]: https://studio.binclusive.io/signup
 [github-downloader]: https://github.com/GianlucaApollaro/Github-Downloader
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
@@ -3620,6 +3637,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-moodley]: https://jamalmazrui.github.io/BlindDevelopers/#dev-moodley
 [dev-morad]: https://jamalmazrui.github.io/BlindDevelopers/#dev-morad
 [dev-mulcahy]: https://jamalmazrui.github.io/BlindDevelopers/#dev-mulcahy
+[dev-nalbant]: https://jamalmazrui.github.io/BlindDevelopers/#dev-nalbant
 [dev-perry]: https://jamalmazrui.github.io/BlindDevelopers/#dev-perry
 [dev-polykanine]: https://jamalmazrui.github.io/BlindDevelopers/#dev-polykanine
 [dev-raman]: https://jamalmazrui.github.io/BlindDevelopers/#dev-raman
