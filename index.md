@@ -23,7 +23,7 @@ Version 1.25.0, December 2026
 
 ## Introduction {#introduction}
 
-This directory lists 217 apps and tools made by 51 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 217 apps and tools made by 52 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -49,32 +49,32 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 217 apps from 51 developers, an average of 4.3 apps per developer (median 2). Of these, 23 developers have one app each; the most prolific are listed below.
+The directory holds 217 apps from 52 developers, an average of 4.2 apps per developer (median 2). Of these, 24 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
-- Windows only: 66 apps.
+- Windows only: 65 apps.
 - More than one platform: 51 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
 - Linux, macOS, and Windows together: 15 apps.
-- Desktop (Linux, macOS, or Windows): 110 apps.
+- Desktop (Linux, macOS, or Windows): 109 apps.
 - Phone or tablet (Android or iOS): 27 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
-- Co-created by two developers in this directory: 4 apps.
+- Co-created by two developers in this directory: 5 apps.
 
 ### Apps per platform {#stats-platform}
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 101
+- [Windows](#platform-windows): 100
 - [JAWS](#platform-jaws): 44
 - [macOS](#platform-macos): 37
 - [NVDA](#platform-nvda): 27
 - [iOS](#platform-ios): 21
-- [Web](#platform-web): 19
+- [Web](#platform-web): 20
 - [Linux](#platform-linux): 18
 - [Android](#platform-android): 14
 - [Claude Code](#platform-claude-code): 5
@@ -118,10 +118,10 @@ From the Tech field, where "(to build)" marks an AI used to make the app rather 
 Counted from the Tech field, which is filled in for 166 of the 217 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
-- Python: 43
+- Python: 42
 - C#: 13
+- JavaScript: 9
 - Swift: 9
-- JavaScript: 8
 - Rust: 8
 - C++: 7
 - HTML: 5
@@ -141,8 +141,8 @@ Counted from the Tech field, which is filled in for 166 of the 217 apps; an app 
 Engines, frameworks, and services from the Tech field that appear in two or more apps. Most first.
 
 - Claude (to build): 19
-- wxPython: 8
 - SwiftUI: 7
+- wxPython: 7
 - .NET Framework: 7
 - AI (to build): 6
 - AI vision models: 4
@@ -169,13 +169,14 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
-- GitHub: 109
+- GitHub: 108
 - Developer website: 92
 - App Store: 11
 - NVDA Community Add-ons: 2
 - Google Play: 1
 - Microsoft Store: 1
 - TestFlight beta: 1
+- Website: 1
 
 ### Most apps by one developer {#stats-developers}
 
@@ -183,7 +184,7 @@ Developers with three or more apps here, most first.
 
 - [Doug Lee](#by-dev-dlee): 47
 - [Andre "Onj" Louis](#by-dev-louis): 27
-- [Jeff Bishop](#by-dev-bishop): 17
+- [Jeff Bishop](#by-dev-bishop): 16
 - [Kelly Ford](#by-dev-ford): 14
 - [Jamal Mazrui](#by-dev-mazrui): 12
 - [Taylor Arndt](#by-dev-arndt): 7
@@ -194,11 +195,11 @@ Developers with three or more apps here, most first.
 - [Joseph Lee](#by-dev-jlee): 4
 - [Luke Leiby](#by-dev-leiby): 4
 - [Tony Malykh](#by-dev-malykh): 4
+- [Christopher "Q" Toth](#by-dev-toth): 4
 - [Dash](#by-dev-dash): 3
 - [Michael Doise](#by-dev-doise): 3
 - [Brian Hartgen](#by-dev-hartgen): 3
 - [André Polykanine](#by-dev-polykanine): 3
-- [Christopher "Q" Toth](#by-dev-toth): 3
 
 ## 0-9 {#letter-0-9}
 
@@ -410,6 +411,16 @@ Claude Code skills that make a spoken audio demo of a Windows app, with AI hosts
 - Developer: [Kelly Ford][dev-ford]
 - Platform: Claude Code, Windows
 - Tech: Claude (to build), Hyper-V, Kokoro, PowerShell, Python
+
+### [Audiom][audiom] {#audiom}
+
+A digital map viewer and editor that presents maps in sound and text as well as visually, so blind people can explore them on their own.
+
+- Available from: Website
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developers: [Brandon Biggs][dev-biggs] and [Christopher "Q" Toth][dev-toth]
+- Platform: Web
+- Tech: Web component, JavaScript
 
 ### [Audir (Audio Director Manager)][dlee-audir] {#dlee-audir}
 
@@ -1384,16 +1395,6 @@ A private AI assistant that chats, transcribes audio, and recognizes text in ima
 - Developer: [Michael Doise][dev-doise]
 - Platform: iOS, macOS
 - Tech: On-device AI
-
-### [Perspective Meetings for Windows][perspective-meetings-windows] {#perspective-meetings-windows}
-
-Keeps meeting links in folders you name, with a local calendar, reminders and a Join command, and works with iCloud calendars and contacts, all from the keyboard and a screen reader.
-
-- Available from: GitHub
-- Category: [Productivity and daily living](#category-productivity-and-daily-living)
-- Developer: [Jeff Bishop][dev-bishop]
-- Platform: Windows
-- Tech: Python, wxPython
 
 ### [Phonon][phonon] {#phonon}
 
@@ -2594,11 +2595,12 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [evvdroid](#evvdroid), Gillespie
 
-### Web (19 apps) {#platform-web}
+### Web (20 apps) {#platform-web}
 
 - [AccDC API](#accdc), Garaventa
 - [AccDC Technical Style Guide](#tsg), Garaventa
 - [ART (Accessibility Reporting Tool)](#art), Breitenfeldt
+- [Audiom](#audiom), Biggs and Toth
 - [AxSGrease](#axsgrease), Teh
 - [Budget Tracker](#budget-tracker), Huffman
 - [CAPTCHA Be Gone](#captcha-be-gone), Toth
@@ -2616,7 +2618,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (101 apps) {#platform-windows}
+### Windows (100 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
@@ -2668,7 +2670,6 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [NVDA Sync](#nvda-sync), Louis
 - [NVGT](#nvgt), Tupy
 - [Paperback](#paperback), Gillespie
-- [Perspective Meetings for Windows](#perspective-meetings-windows), Bishop
 - [PlanCake](#plancake), Polykanine
 - [podHarvest](#podharvest), Bishop
 - [PortableApps Sync](#portableapps-sync), Louis
@@ -2880,6 +2881,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 ### Productivity and daily living (22 apps) {#category-productivity-and-daily-living}
 
 - [Anova Oven Bridge](#anova-oven-bridge), Bahram
+- [Audiom](#audiom), Biggs and Toth
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [Budget Tracker](#budget-tracker), Huffman
 - [CAPTCHA Be Gone](#captcha-be-gone), Toth
@@ -2887,7 +2889,6 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [DbDo](#dbdo), Mazrui
 - [Intersector](#intersector), Salsiccia
 - [NFB 2026 Convention Web App](#nfb26), Meddaugh
-- [Perspective Meetings for Windows](#perspective-meetings-windows), Bishop
 - [The Prompt Vault](#prompt-vault), Gebhard
 - [QuickCalc](#quickcalc), Ford
 - [Quill Inkwell](#quill-inkwell), Bishop
@@ -3017,11 +3018,14 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [RABBIT](#rabbit)
 
-### [Jeff Bishop][dev-bishop] (17 apps) {#by-dev-bishop}
+### [Brandon Biggs][dev-biggs] (1 app) {#by-dev-biggs}
+
+- [Audiom](#audiom)
+
+### [Jeff Bishop][dev-bishop] (16 apps) {#by-dev-bishop}
 
 - [Accessibility Agents](#accessibility-agents)
 - [GLOW Accessibility Toolkit](#glow)
-- [Perspective Meetings for Windows](#perspective-meetings-windows)
 - [podHarvest](#podharvest)
 - [Quill](#quill)
 - [Quill Cast](#quill-cast)
@@ -3346,8 +3350,9 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [AI Content Describer](#ai-content-describer)
 
-### [Christopher "Q" Toth][dev-toth] (3 apps) {#by-dev-toth}
+### [Christopher "Q" Toth][dev-toth] (4 apps) {#by-dev-toth}
 
+- [Audiom](#audiom)
 - [CAPTCHA Be Gone](#captcha-be-gone)
 - [NVDA Remote](#nvda-remote)
 - [QRead](#qread)
@@ -3363,11 +3368,11 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 [anova-oven-bridge]: https://github.com/sinabahram/anova-oven-bridge
 [app-2htm]: https://github.com/JamalMazrui/2htm
+[audiom]: https://audiom.net/
 [github-downloader]: https://github.com/GianlucaApollaro/Github-Downloader
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
 [macdirstat]: https://github.com/trypsynth/MacDirStat
-[perspective-meetings-windows]: https://github.com/Community-Access/perspective-meetings-windows
 [podharvest]: https://github.com/Community-Access/podharvest
 [quill-cast]: https://quillforall.org/docs/cast-userguide.html
 [quill-converter]: https://quillforall.org/converter.html
@@ -3584,6 +3589,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-arndt]: https://jamalmazrui.github.io/BlindDevelopers/#dev-arndt
 [dev-bahram]: https://jamalmazrui.github.io/BlindDevelopers/#dev-bahram
 [dev-barth]: https://jamalmazrui.github.io/BlindDevelopers/#dev-barth
+[dev-biggs]: https://jamalmazrui.github.io/BlindDevelopers/#dev-biggs
 [dev-bishop]: https://jamalmazrui.github.io/BlindDevelopers/#dev-bishop
 [dev-boyer]: https://jamalmazrui.github.io/BlindDevelopers/#dev-boyer
 [dev-bracey]: https://jamalmazrui.github.io/BlindDevelopers/#dev-bracey
