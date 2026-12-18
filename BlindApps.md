@@ -4,7 +4,7 @@ subtitle: "A Directory of 219 Apps and Tools Created by Developers Who Are Blind
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.27.0"
+version: "v1.28.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -19,11 +19,11 @@ keywords:
   - VoiceOver
 ---
 
-Version 1.27.0, December 2026
+Version 1.28.0, December 2026
 
 ## Introduction {#introduction}
 
-This directory lists 219 apps and tools made by 54 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 219 apps and tools made by 55 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -49,7 +49,7 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 219 apps from 54 developers, an average of 4.1 apps per developer (median 2). Of these, 26 developers have one app each; the most prolific are listed below.
+The directory holds 219 apps from 55 developers, an average of 4.0 apps per developer (median 2). Of these, 27 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
@@ -63,7 +63,7 @@ A platform is the kind of place an app runs: an operating system, the web, a dev
 - Phone or tablet (Android or iOS): 27 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
-- Co-created by two developers in this directory: 5 apps.
+- Co-created by two developers in this directory: 6 apps.
 
 ### Apps per platform {#stats-platform}
 
@@ -1068,7 +1068,7 @@ Job Access With Speech, the long-standing and widely used commercial screen read
 
 - Available from: Developer website
 - Category: [Screen readers and speech](#category-screen-readers-and-speech)
-- Developer: [Glen Gordon][dev-gordon]
+- Developers: [Glen Gordon][dev-gordon] and [Ted Henter][dev-henter]
 - Platform: Windows
 
 ### [JAWS Alert Manager (JAM)][dlee-jam] {#dlee-jam}
@@ -3172,6 +3172,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Leasey](#leasey)
 - [Zoom Professional Scripts](#zoom-meetings)
 
+### [Ted Henter][dev-henter] (1 app) {#by-dev-henter}
+
+- [JAWS](#jaws)
+
 ### [Jim Homme][dev-homme] (1 app) {#by-dev-homme}
 
 - [DexedAccessible](#dexedaccessible)
@@ -3643,6 +3647,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-godfrey]: https://jamalmazrui.github.io/BlindDevelopers/#dev-godfrey
 [dev-gordon]: https://jamalmazrui.github.io/BlindDevelopers/#dev-gordon
 [dev-hartgen]: https://jamalmazrui.github.io/BlindDevelopers/#dev-hartgen
+[dev-henter]: https://jamalmazrui.github.io/BlindDevelopers/#dev-henter
 [dev-karaca]: https://jamalmazrui.github.io/BlindDevelopers/#dev-karaca
 [dev-dlee]: https://jamalmazrui.github.io/BlindDevelopers/#dev-dlee
 [dev-jlee]: https://jamalmazrui.github.io/BlindDevelopers/#dev-jlee
