@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 219 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 223 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.28.0"
+version: "v1.29.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -19,11 +19,11 @@ keywords:
   - VoiceOver
 ---
 
-Version 1.28.0, December 2026
+Version 1.29.0, December 2026
 
 ## Introduction {#introduction}
 
-This directory lists 219 apps and tools made by 55 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 223 apps and tools made by 57 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -49,18 +49,18 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 219 apps from 55 developers, an average of 4.0 apps per developer (median 2). Of these, 27 developers have one app each; the most prolific are listed below.
+The directory holds 223 apps from 57 developers, an average of 3.9 apps per developer (median 2). Of these, 28 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
 - Windows only: 65 apps.
-- More than one platform: 52 apps.
+- More than one platform: 53 apps.
 - Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
 - Linux, macOS, and Windows together: 16 apps.
 - Desktop (Linux, macOS, or Windows): 110 apps.
-- Phone or tablet (Android or iOS): 27 apps, of which 8 run on both.
+- Phone or tablet (Android or iOS): 30 apps, of which 8 run on both.
 - Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
 - Co-created by two developers in this directory: 6 apps.
@@ -73,13 +73,14 @@ Most first; an app on several platforms counts once for each.
 - [JAWS](#platform-jaws): 44
 - [macOS](#platform-macos): 38
 - [NVDA](#platform-nvda): 27
-- [iOS](#platform-ios): 21
+- [iOS](#platform-ios): 24
 - [Web](#platform-web): 21
 - [Linux](#platform-linux): 19
 - [Android](#platform-android): 14
 - [Claude Code](#platform-claude-code): 5
 - [GitHub Copilot](#platform-github-copilot): 2
 - [REAPER](#platform-reaper): 2
+- [watchOS](#platform-watchos): 2
 - [Ableton Move](#platform-ableton-move): 1
 - [Codex CLI](#platform-codex-cli): 1
 - [Fire OS](#platform-fire-os): 1
@@ -97,31 +98,31 @@ Most first; each app has one category.
 - [Developer tools and libraries](#category-developer-tools-and-libraries): 19
 - [Files and system utilities](#category-files-and-system-utilities): 17
 - [Media and listening](#category-media-and-listening): 15
-- [Documents and reading](#category-documents-and-reading): 13
+- [Documents and reading](#category-documents-and-reading): 14
 - [Screen readers and speech](#category-screen-readers-and-speech): 13
-- [Communication](#category-communication): 9
+- [Communication](#category-communication): 10
 - [Accessibility testing and remediation](#category-accessibility-testing-and-remediation): 7
 - [AI and visual assistance](#category-ai-and-visual-assistance): 7
-- [Games and game engines](#category-games-and-game-engines): 6
+- [Games and game engines](#category-games-and-game-engines): 7
+- [Education and training](#category-education-and-training): 5
 - [Braille and tactile](#category-braille-and-tactile): 4
-- [Education and training](#category-education-and-training): 4
 
 ### AI {#stats-ai}
 
 From the Tech field, where "(to build)" marks an AI used to make the app rather than one the app uses.
 
-- Using AI while it runs: 16 apps.
+- Using AI while it runs: 17 apps.
 - Built with the help of an AI: 32 apps.
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 168 of the 219 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 172 of the 223 apps; an app written in two languages counts once for each. Most first.
 
 - JAWS scripts: 44
 - Python: 43
 - C#: 13
+- Swift: 13
 - JavaScript: 9
-- Swift: 9
 - Rust: 8
 - C++: 7
 - HTML: 5
@@ -171,7 +172,7 @@ Counted by each app's main link. GitHub links usually mean the source code is pu
 
 - GitHub: 109
 - Developer website: 92
-- App Store: 11
+- App Store: 15
 - NVDA Community Add-ons: 2
 - Website: 2
 - Google Play: 1
@@ -192,12 +193,12 @@ Developers with three or more apps here, most first.
 - [Tony Gebhard](#by-dev-gebhard): 7
 - [Quin Gillespie](#by-dev-gillespie): 7
 - [James "Jamie" Teh](#by-dev-teh): 6
+- [Michael Doise](#by-dev-doise): 4
 - [Joseph Lee](#by-dev-jlee): 4
 - [Luke Leiby](#by-dev-leiby): 4
 - [Tony Malykh](#by-dev-malykh): 4
 - [Christopher "Q" Toth](#by-dev-toth): 4
 - [Dash](#by-dev-dash): 3
-- [Michael Doise](#by-dev-doise): 3
 - [Brian Hartgen](#by-dev-hartgen): 3
 - [André Polykanine](#by-dev-polykanine): 3
 
@@ -724,6 +725,16 @@ An accessible fork of the open-source Dexed synthesizer, a software version of Y
 - Platform: Linux, macOS, Windows
 - Tech: C++, Claude (to build)
 
+### [DeyesFree][deyesfree] {#deyesfree}
+
+A dice roller for iPhone and Apple Watch whose recorded voice speaks every die and the total, built for blind and low-vision players.
+
+- Available from: App Store
+- Category: [Games and game engines](#category-games-and-game-engines)
+- Developer: [Harrison Tu][dev-tu]
+- Platform: iOS, watchOS
+- Tech: Swift, Siri Shortcuts
+
 ### [Discord JAWS Scripts][dlee-discord] {#dlee-discord}
 
 JAWS scripts for the Discord chat app.
@@ -927,6 +938,16 @@ JAWS scripts for the GoldWave audio editor, hosted on his site and mostly writte
 - Developer: [Doug Lee][dev-dlee]
 - Platform: JAWS
 - Tech: JAWS scripts
+
+### [GoTalker][gotalker] {#gotalker}
+
+A talking phrasebook for the Apple Watch that speaks more than 1,000 travel words and phrases in other languages, offline.
+
+- Available from: App Store
+- Category: [Communication](#category-communication)
+- Developer: [Harrison Tu][dev-tu]
+- Platform: watchOS
+- Tech: Swift
 
 ### [Graphiti][graphiti] {#graphiti}
 
@@ -1385,6 +1406,16 @@ Makes the REAPER digital audio workstation accessible to screen reader users on 
 - Tech: C++
 
 ## P {#letter-p}
+
+### [Paper Secretary][paper-secretary] {#paper-secretary}
+
+Reads paper mail and digital bills aloud on the iPhone, telling who sent each piece, what it is, what is owed and when, and remembers it for later questions, with an add-on that fills and signs forms by voice.
+
+- Available from: App Store
+- Category: [Documents and reading](#category-documents-and-reading)
+- Developer: [VaShaun Jones][dev-jones-vashaun]
+- Platform: iOS
+- Tech: Swift, on-device AI
 
 ### [Paperback][paperback] {#paperback}
 
@@ -2197,6 +2228,16 @@ Lets Claude Code test Windows desktop apps inside a Hyper-V virtual machine, rea
 - Platform: Claude Code, Windows
 - Tech: Claude (to build), Hyper-V, PowerShell Direct
 
+### [VO Starter][vo-starter] {#vo-starter}
+
+Teaches new blind and low-vision iPhone and iPad users VoiceOver in short, step-by-step lessons.
+
+- Available from: App Store
+- Category: [Education and training](#category-education-and-training)
+- Developer: [Michael Doise][dev-doise]
+- Platform: iOS
+- Tech: Swift
+
 ### [VoiceView][voiceview] {#voiceview}
 
 Amazon's built-in screen reader for Fire tablets, Fire TV, and Echo Show smart displays.
@@ -2444,14 +2485,16 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [Graphiti](#graphiti), Perry
 
-### iOS (21 apps) {#platform-ios}
+### iOS (24 apps) {#platform-ios}
 
 - [ACB Link](#acb-link), Doise
 - [BlindRSS for iOS](#blindrss-ios), Bracey
 - [The Card Place](#card-place), Ford
 - [Clipman](#clipman), Louis
+- [DeyesFree](#deyesfree), Tu
 - [Intersector](#intersector), Salsiccia
 - [Lumin](#lumin), Ganesh
+- [Paper Secretary](#paper-secretary), Jones
 - [Perspective Intelligence](#perspective-intelligence), Doise
 - [Phonon](#phonon), Louis
 - [Ramblio](#ramblio), Stirland
@@ -2463,6 +2506,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [TifloAcosta App](#tifloacosta-app), Acosta
 - [VAL: Voice, Alarm & Chimes](#val), Williams
 - [Vision AI Assistant](#vision-ai-assistant), Lovely
+- [VO Starter](#vo-starter), Doise
 - [WayAround](#wayaround), Doise
 - [WeatherFast](#weatherfast), Ford
 - [zEdit](#zedit), Karaca
@@ -2612,6 +2656,11 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [OSARA](#osara), Teh
 - [ReaKontrol](#reakontrol), Teh
+
+### watchOS (2 apps) {#platform-watchos}
+
+- [DeyesFree](#deyesfree), Tu
+- [GoTalker](#gotalker), Tu
 
 ### Wear OS (1 app) {#platform-wear-os}
 
@@ -2800,11 +2849,12 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Graphiti](#graphiti), Perry
 - [Liblouis](#liblouis), Boyer
 
-### Communication (9 apps) {#category-communication}
+### Communication (10 apps) {#category-communication}
 
 - [Accessible Live Captions](#accessible-live-captions), Ford
 - [BlindFB](#blindfb), Bracey
 - [Fedra](#fedra), Gillespie
+- [GoTalker](#gotalker), Tu
 - [Lumin](#lumin), Ganesh
 - [QuickMail](#quickmail), Ford
 - [Ramblio](#ramblio), Stirland
@@ -2834,12 +2884,13 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [wx-accessible-menubar](#wx-accessible-menubar), Arndt
 - [wx-accessible-webview](#wx-accessible-webview), Arndt
 
-### Documents and reading (13 apps) {#category-documents-and-reading}
+### Documents and reading (14 apps) {#category-documents-and-reading}
 
 - [2htm](#app-2htm), Mazrui
 - [bookFido](#bookfido), Mazrui
 - [EdSharp](#edsharp), Mazrui
 - [Fanfic Downloader](#fanfic-downloader), Louis
+- [Paper Secretary](#paper-secretary), Jones
 - [Paperback](#paperback), Gillespie
 - [PlanCake](#plancake), Polykanine
 - [QRead](#qread), Toth
@@ -2850,11 +2901,12 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [ScanMaster](#scanmaster), Moodley
 - [TG Imprint](#tg-imprint), Gebhard
 
-### Education and training (4 apps) {#category-education-and-training}
+### Education and training (5 apps) {#category-education-and-training}
 
 - [American Explorer](#american-explorer), Gebhard
 - [NVDA Coach](#nvda-coach), Gebhard
 - [TifloAcosta App](#tifloacosta-app), Acosta
+- [VO Starter](#vo-starter), Doise
 - [Word Champion](#word-champion), Gebhard
 
 ### Files and system utilities (17 apps) {#category-files-and-system-utilities}
@@ -2877,9 +2929,10 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [TD Sound Manager](#td-sound-manager), Dash
 - [urlFido](#urlfido), Mazrui
 
-### Games and game engines (6 apps) {#category-games-and-game-engines}
+### Games and game engines (7 apps) {#category-games-and-game-engines}
 
 - [The Card Place](#card-place), Ford
+- [DeyesFree](#deyesfree), Tu
 - [HearthstoneAccess Patcher](#hearthstone-patcher), Leiby
 - [LWorks Audio Games](#lworks), Erven
 - [NVGT](#nvgt), Tupy
@@ -3102,10 +3155,11 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Mini Load](#mini-load)
 - [TD Sound Manager](#td-sound-manager)
 
-### [Michael Doise][dev-doise] (3 apps) {#by-dev-doise}
+### [Michael Doise][dev-doise] (4 apps) {#by-dev-doise}
 
 - [ACB Link](#acb-link)
 - [Perspective Intelligence](#perspective-intelligence)
+- [VO Starter](#vo-starter)
 - [WayAround](#wayaround)
 
 ### [Liam Erven][dev-erven] (1 app) {#by-dev-erven}
@@ -3184,6 +3238,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [Budget Tracker](#budget-tracker)
 - [Your Medication Station](#your-medication-station)
+
+### [VaShaun Jones][dev-jones-vashaun] (1 app) {#by-dev-jones-vashaun}
+
+- [Paper Secretary](#paper-secretary)
 
 ### [Meriç Karaca][dev-karaca] (2 apps) {#by-dev-karaca}
 
@@ -3395,6 +3453,11 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [NVDA Remote](#nvda-remote)
 - [QRead](#qread)
 
+### [Harrison Tu][dev-tu] (2 apps) {#by-dev-tu}
+
+- [DeyesFree](#deyesfree)
+- [GoTalker](#gotalker)
+
 ### [Sam Tupy][dev-tupy] (2 apps) {#by-dev-tupy}
 
 - [NVGT](#nvgt)
@@ -3409,10 +3472,13 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [audiom]: https://audiom.net/
 [binclusive-content-studio]: https://studio.binclusive.io/signup
 [brailler]: https://github.com/ajrgodfrey/BrailleR
+[deyesfree]: https://apps.apple.com/us/app/deyesfree/id1551470604
 [github-downloader]: https://github.com/GianlucaApollaro/Github-Downloader
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
+[gotalker]: https://apps.apple.com/us/app/id1563978592
 [macdirstat]: https://github.com/trypsynth/MacDirStat
+[paper-secretary]: https://apps.apple.com/us/app/paper-secretary/id6834084891
 [podharvest]: https://github.com/Community-Access/podharvest
 [quill-cast]: https://quillforall.org/docs/cast-userguide.html
 [quill-converter]: https://quillforall.org/converter.html
@@ -3514,6 +3580,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [val]: https://apps.apple.com/us/app/val-voice-alarm-chimes/id6760596283
 [vision-ai-assistant]: https://visionaiassistant.com
 [vmtest]: https://github.com/kellylford/TheWorkBench
+[vo-starter]: https://apps.apple.com/us/app/vo-starter/id6455786629
 [voiceview]: https://www.amazon.com/b?node=21213727011
 [intersector]: https://apps.apple.com/us/app/intersector/id6777891238
 [lumin]: https://apps.apple.com/app/id6762822189
@@ -3648,6 +3715,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-gordon]: https://jamalmazrui.github.io/BlindDevelopers/#dev-gordon
 [dev-hartgen]: https://jamalmazrui.github.io/BlindDevelopers/#dev-hartgen
 [dev-henter]: https://jamalmazrui.github.io/BlindDevelopers/#dev-henter
+[dev-jones-vashaun]: https://jamalmazrui.github.io/BlindDevelopers/#dev-jones-vashaun
 [dev-karaca]: https://jamalmazrui.github.io/BlindDevelopers/#dev-karaca
 [dev-dlee]: https://jamalmazrui.github.io/BlindDevelopers/#dev-dlee
 [dev-jlee]: https://jamalmazrui.github.io/BlindDevelopers/#dev-jlee
@@ -3674,6 +3742,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-teh]: https://jamalmazrui.github.io/BlindDevelopers/#dev-teh
 [dev-temm]: https://jamalmazrui.github.io/BlindDevelopers/#dev-temm
 [dev-toth]: https://jamalmazrui.github.io/BlindDevelopers/#dev-toth
+[dev-tu]: https://jamalmazrui.github.io/BlindDevelopers/#dev-tu
 [dev-tupy]: https://jamalmazrui.github.io/BlindDevelopers/#dev-tupy
 [dev-williams]: https://jamalmazrui.github.io/BlindDevelopers/#dev-williams
 [app-2htm-setup]: https://github.com/JamalMazrui/2htm/releases/latest/download/2htm_setup.exe
