@@ -1,10 +1,10 @@
 ---
 title: "Blind Apps"
-subtitle: "A Directory of 223 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 251 Apps and Tools Created by Developers Who Are Blind or Have Low Vision"
 description: "A directory of apps and tools made by blind and low-vision developers, with a link to each, its platforms, its technology, and statistics about the collection."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.29.0"
+version: "v1.31.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -19,11 +19,11 @@ keywords:
   - VoiceOver
 ---
 
-Version 1.29.0, December 2026
+Version 1.31.0, December 2026
 
 ## Introduction {#introduction}
 
-This directory lists 223 apps and tools made by 57 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
+This directory lists 251 apps and tools made by 64 developers who are blind or have low vision. It is a companion to [Blind Developers][blind-developers], which profiles the people. This page puts the apps first, so you can find a tool by name, platform, or purpose.
 
 An app is included when all of the following are true, the same tests Blind Developers uses:
 
@@ -49,34 +49,34 @@ Each app belongs to its developer and keeps its own license. This directory's ow
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 223 apps from 57 developers, an average of 3.9 apps per developer (median 2). Of these, 28 developers have one app each; the most prolific are listed below.
+The directory holds 251 apps from 64 developers, an average of 3.9 apps per developer (median 2). Of these, 31 developers have one app each; the most prolific are listed below.
 
 ### Reach across platforms {#stats-reach}
 
 A platform is the kind of place an app runs: an operating system, the web, a device, or another program the app lives inside, such as a screen reader, the REAPER audio workstation, a music device's own software, or an AI coding tool.
 
-- Windows only: 65 apps.
-- More than one platform: 53 apps.
-- Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 78 apps.
-- Linux, macOS, and Windows together: 16 apps.
-- Desktop (Linux, macOS, or Windows): 110 apps.
-- Phone or tablet (Android or iOS): 30 apps, of which 8 run on both.
-- Screen reader extensions (JAWS scripts and NVDA add-ons): 70 apps.
+- Windows only: 78 apps.
+- More than one platform: 59 apps.
+- Living inside another program (a screen reader, REAPER, a music device's software, or an AI coding tool): 84 apps.
+- Linux, macOS, and Windows together: 18 apps.
+- Desktop (Linux, macOS, or Windows): 130 apps.
+- Phone or tablet (Android or iOS): 34 apps, of which 8 run on both.
+- Screen reader extensions (JAWS scripts and NVDA add-ons): 76 apps.
 - Widest reach: [Clipman](#clipman), on 5 platforms (Android, iOS, Linux, macOS, Windows).
-- Co-created by two developers in this directory: 6 apps.
+- Co-created by two developers in this directory: 7 apps.
 
 ### Apps per platform {#stats-platform}
 
 Most first; an app on several platforms counts once for each.
 
-- [Windows](#platform-windows): 101
-- [JAWS](#platform-jaws): 44
-- [macOS](#platform-macos): 38
-- [NVDA](#platform-nvda): 27
-- [iOS](#platform-ios): 24
+- [Windows](#platform-windows): 118
+- [JAWS](#platform-jaws): 45
+- [macOS](#platform-macos): 44
+- [NVDA](#platform-nvda): 32
+- [iOS](#platform-ios): 27
+- [Linux](#platform-linux): 22
 - [Web](#platform-web): 21
-- [Linux](#platform-linux): 19
-- [Android](#platform-android): 14
+- [Android](#platform-android): 15
 - [Claude Code](#platform-claude-code): 5
 - [GitHub Copilot](#platform-github-copilot): 2
 - [REAPER](#platform-reaper): 2
@@ -92,38 +92,38 @@ Most first; an app on several platforms counts once for each.
 
 Most first; each app has one category.
 
-- [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts): 62
-- [Productivity and daily living](#category-productivity-and-daily-living): 22
-- [Audio and video production](#category-audio-and-video-production): 21
-- [Developer tools and libraries](#category-developer-tools-and-libraries): 19
-- [Files and system utilities](#category-files-and-system-utilities): 17
-- [Media and listening](#category-media-and-listening): 15
-- [Documents and reading](#category-documents-and-reading): 14
-- [Screen readers and speech](#category-screen-readers-and-speech): 13
-- [Communication](#category-communication): 10
+- [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts): 68
+- [Audio and video production](#category-audio-and-video-production): 26
+- [Productivity and daily living](#category-productivity-and-daily-living): 25
+- [Files and system utilities](#category-files-and-system-utilities): 22
+- [Developer tools and libraries](#category-developer-tools-and-libraries): 20
+- [Media and listening](#category-media-and-listening): 16
+- [Documents and reading](#category-documents-and-reading): 15
+- [Screen readers and speech](#category-screen-readers-and-speech): 15
+- [Communication](#category-communication): 11
+- [AI and visual assistance](#category-ai-and-visual-assistance): 9
 - [Accessibility testing and remediation](#category-accessibility-testing-and-remediation): 7
-- [AI and visual assistance](#category-ai-and-visual-assistance): 7
 - [Games and game engines](#category-games-and-game-engines): 7
-- [Education and training](#category-education-and-training): 5
+- [Education and training](#category-education-and-training): 6
 - [Braille and tactile](#category-braille-and-tactile): 4
 
 ### AI {#stats-ai}
 
 From the Tech field, where "(to build)" marks an AI used to make the app rather than one the app uses.
 
-- Using AI while it runs: 17 apps.
+- Using AI while it runs: 19 apps.
 - Built with the help of an AI: 32 apps.
 
 ### Programming languages {#stats-languages}
 
-Counted from the Tech field, which is filled in for 172 of the 223 apps; an app written in two languages counts once for each. Most first.
+Counted from the Tech field, which is filled in for 188 of the 251 apps; an app written in two languages counts once for each. Most first.
 
+- Python: 51
 - JAWS scripts: 44
-- Python: 43
-- C#: 13
-- Swift: 13
+- C#: 14
+- Swift: 14
 - JavaScript: 9
-- Rust: 8
+- Rust: 9
 - C++: 7
 - HTML: 5
 - CSS: 3
@@ -142,12 +142,13 @@ Counted from the Tech field, which is filled in for 172 of the 223 apps; an app 
 Engines, frameworks, and services from the Tech field that appear in two or more apps. Most first.
 
 - Claude (to build): 19
-- SwiftUI: 7
-- wxPython: 7
-- .NET Framework: 7
+- wxPython: 9
+- SwiftUI: 8
+- .NET Framework: 8
 - AI (to build): 6
 - AI vision models: 4
 - Microsoft Edge: 4
+- Claude: 3
 - FFmpeg: 3
 - Hyper-V: 3
 - WPF: 3
@@ -170,9 +171,9 @@ Engines, frameworks, and services from the Tech field that appear in two or more
 
 Counted by each app's main link. GitHub links usually mean the source code is public.
 
-- GitHub: 109
-- Developer website: 92
-- App Store: 15
+- GitHub: 124
+- Developer website: 102
+- App Store: 18
 - NVDA Community Add-ons: 2
 - Website: 2
 - Google Play: 1
@@ -184,20 +185,23 @@ Counted by each app's main link. GitHub links usually mean the source code is pu
 Developers with three or more apps here, most first.
 
 - [Doug Lee](#by-dev-dlee): 47
-- [Andre "Onj" Louis](#by-dev-louis): 27
-- [Jeff Bishop](#by-dev-bishop): 16
-- [Kelly Ford](#by-dev-ford): 14
+- [Andre "Onj" Louis](#by-dev-louis): 28
+- [Jeff Bishop](#by-dev-bishop): 18
+- [Kelly Ford](#by-dev-ford): 15
 - [Jamal Mazrui](#by-dev-mazrui): 12
-- [Taylor Arndt](#by-dev-arndt): 7
+- [Quin Gillespie](#by-dev-gillespie): 9
+- [Taylor Arndt](#by-dev-arndt): 8
 - [Brandon Bracey](#by-dev-bracey): 7
+- [Andrea Dessolis](#by-dev-dessolis): 7
 - [Tony Gebhard](#by-dev-gebhard): 7
-- [Quin Gillespie](#by-dev-gillespie): 7
 - [James "Jamie" Teh](#by-dev-teh): 6
-- [Michael Doise](#by-dev-doise): 4
+- [Michael Doise](#by-dev-doise): 5
+- [Ahmed Samy El-khouly](#by-dev-samy): 5
 - [Joseph Lee](#by-dev-jlee): 4
 - [Luke Leiby](#by-dev-leiby): 4
 - [Tony Malykh](#by-dev-malykh): 4
 - [Christopher "Q" Toth](#by-dev-toth): 4
+- [Kamal Yaser](#by-dev-yaser): 4
 - [Dash](#by-dev-dash): 3
 - [Brian Hartgen](#by-dev-hartgen): 3
 - [André Polykanine](#by-dev-polykanine): 3
@@ -274,6 +278,16 @@ Captions anything a Windows computer can hear, such as a meeting, a video, or on
 - Developer: [Kelly Ford][dev-ford]
 - Platform: Windows
 - Tech: Windows on-device AI speech recognition (NPU)
+
+### [AccessiMind OS][accessimind-os] {#accessimind-os}
+
+A Debian Linux desktop you can work by ear and keyboard, with a spoken startup menu and its own screen reader, run from a USB drive or inside Windows.
+
+- Available from: GitHub
+- Category: [Screen readers and speech](#category-screen-readers-and-speech)
+- Developer: [Sarper Arıkan][dev-arikan]
+- Platform: Linux, Windows
+- Tech: Debian, Linda, MATE, NVDA
 
 ### [AccessKit][accesskit] {#accesskit}
 
@@ -403,6 +417,16 @@ JAWS scripts for the Audible app for Windows 10.
 - Platform: JAWS
 - Tech: JAWS scripts
 
+### [Audio Switcher][audio-switcher] {#audio-switcher}
+
+Changes your Windows speaker or microphone with one key from anywhere, and can switch a whole set of devices at once.
+
+- Available from: GitHub
+- Category: [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts)
+- Developer: [Kamal Yaser][dev-yaser]
+- Platform: NVDA
+- Tech: Python
+
 ### [audio-demo and sr-test][audio-demo] {#audio-demo}
 
 Claude Code skills that make a spoken audio demo of a Windows app, with AI hosts between real screen reader recordings, and check an app's NVDA or Narrator speech against what each key press should say.
@@ -454,6 +478,16 @@ User scripts that fix accessibility problems on particular websites, such as Bug
 - Tech: JavaScript, user scripts
 
 ## B {#letter-b}
+
+### [Backtalk][backtalk] {#backtalk}
+
+An Android screen reader built from Google's TalkBack, with the same gestures and menus, quicker speech, and more settings under your control.
+
+- Available from: GitHub
+- Category: [Screen readers and speech](#category-screen-readers-and-speech)
+- Developer: [Quin Gillespie][dev-gillespie]
+- Platform: Android
+- Tech: TalkBack
 
 ### [BatCon][batcon] {#batcon}
 
@@ -663,6 +697,15 @@ A clipboard manager that keeps a searchable, organized history for fast keyboard
 - Developer: [Andre "Onj" Louis][dev-louis]
 - Platform: Android, iOS, Linux, macOS, Windows
 
+### [ClipType][cliptype] {#cliptype}
+
+Types what is on your clipboard one key at a time, so text goes into boxes that refuse a paste.
+
+- Available from: GitHub
+- Category: [Files and system utilities](#category-files-and-system-utilities)
+- Developer: [Ahmed Samy El-khouly][dev-samy]
+- Platform: Windows
+
 ### [Codestats][codestats] {#codestats}
 
 A very fast command-line tool that reports detailed statistics about a codebase across hundreds of programming languages.
@@ -807,6 +850,16 @@ The "Complete Audio Desktop," a speech interface built on the Emacs editor.
 - Platform: Linux, macOS
 - Tech: Emacs Lisp, Tcl
 
+### [EqualPhoto][equalphoto] {#equalphoto}
+
+A working joke with a point: a Mac photo viewer that hides pictures from sighted people the way image describers often refuse to describe them to blind people.
+
+- Available from: GitHub
+- Category: [AI and visual assistance](#category-ai-and-visual-assistance)
+- Developer: [Quin Gillespie][dev-gillespie]
+- Platform: macOS
+- Tech: Swift
+
 ### [evvdroid][evvdroid] {#evvdroid}
 
 Brings the Eloquence text-to-speech voice to Android phones and Wear OS watches.
@@ -939,6 +992,16 @@ JAWS scripts for the GoldWave audio editor, hosted on his site and mostly writte
 - Platform: JAWS
 - Tech: JAWS scripts
 
+### [Google Workspace for JAWS][google-workspace-for-jaws] {#google-workspace-for-jaws}
+
+Gives Gmail, Google Calendar, Google Contacts and Google Chat the keys and spoken reading of Outlook, with safe practice lessons that never touch your real mail.
+
+- Available from: GitHub
+- Category: [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts)
+- Developer: [Cory Kadlik][dev-kadlik]
+- Platform: JAWS
+- Tech: JAWS Script
+
 ### [GoTalker][gotalker] {#gotalker}
 
 A talking phrasebook for the Apple Watch that speaks more than 1,000 travel words and phrases in other languages, offline.
@@ -948,6 +1011,15 @@ A talking phrasebook for the Apple Watch that speaks more than 1,000 travel word
 - Developer: [Harrison Tu][dev-tu]
 - Platform: watchOS
 - Tech: Swift
+
+### [Gram Access][gram-access] {#gram-access}
+
+Brings Telegram's chats, groups, channels, calls and voice message transcripts into one Windows program made for NVDA and JAWS, in English, Italian and Spanish.
+
+- Available from: Developer website
+- Category: [Communication](#category-communication)
+- Developer: [Andrea Dessolis][dev-dessolis]
+- Platform: Windows
 
 ### [Graphiti][graphiti] {#graphiti}
 
@@ -960,6 +1032,15 @@ A refreshable tactile graphics display that presents braille and images on a fie
 
 ## H {#letter-h}
 
+### [Harmonic Thread][harmonic-thread] {#harmonic-thread}
+
+A software synthesizer with keys, basses, chords and drum kits, used as a plug-in inside music programs.
+
+- Available from: GitHub
+- Category: [Audio and video production](#category-audio-and-video-production)
+- Developer: [Andre "Onj" Louis][dev-louis]
+- Platform: macOS, Windows
+
 ### [Hayaemon JAWS Scripts][dlee-hayaemon] {#dlee-hayaemon}
 
 JAWS scripts for the Hayaemon audio player.
@@ -969,6 +1050,33 @@ JAWS scripts for the Hayaemon audio player.
 - Developer: [Doug Lee][dev-dlee]
 - Platform: JAWS
 - Tech: JAWS scripts
+
+### [HDX Recorder][hdx-recorder] {#hdx-recorder}
+
+Records audio and video, and runs a radio broadcast from a control room with a mixer and effects.
+
+- Available from: Developer website
+- Category: [Audio and video production](#category-audio-and-video-production)
+- Developer: [Andrea Dessolis][dev-dessolis]
+- Platform: Windows
+
+### [HDX Video Edit][hdx-video-edit] {#hdx-video-edit}
+
+An accessible video editor with titles, music and effects, which also makes vertical Shorts and YouTube chapters.
+
+- Available from: Developer website
+- Category: [Audio and video production](#category-audio-and-video-production)
+- Developer: [Andrea Dessolis][dev-dessolis]
+- Platform: Windows
+
+### [HDX VM][hdx-vm] {#hdx-vm}
+
+Works the Voicemeeter audio mixer accessibly, so you can route sound, set volumes and use its channels.
+
+- Available from: Developer website
+- Category: [Audio and video production](#category-audio-and-video-production)
+- Developer: [Andrea Dessolis][dev-dessolis]
+- Platform: Windows
 
 ### [HearthstoneAccess Patcher][hearthstone-patcher] {#hearthstone-patcher}
 
@@ -1052,6 +1160,26 @@ Moves through code and other text by indentation level, jumping to sibling, pare
 - Platform: NVDA
 - Tech: Python
 
+### [Instant Access][instant-access] {#instant-access}
+
+Gives NVDA one key that opens your own private keyboard, where a single letter opens a program, folder or website, or runs a chain of steps.
+
+- Available from: GitHub
+- Category: [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts)
+- Developer: [Kamal Yaser][dev-yaser]
+- Platform: NVDA
+- Tech: Python
+
+### [Instant Timer][instant-timer] {#instant-timer}
+
+Adds five preset countdown timers, a quick timer and a stopwatch to NVDA, with a chime and spoken alert when time is up.
+
+- Available from: GitHub
+- Category: [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts)
+- Developer: [Kamal Yaser][dev-yaser]
+- Platform: NVDA
+- Tech: Python
+
 ### [Intersector][intersector] {#intersector}
 
 Announces nearby and upcoming street intersections, with their distance and direction, as a blind traveler walks or rides, with an Apple Watch companion.
@@ -1111,6 +1239,16 @@ JAWS scripts that report progress bar changes with sounds, for JAWS 12 and later
 - Developer: [Doug Lee][dev-dlee]
 - Platform: JAWS
 - Tech: JAWS scripts
+
+### [jKey][jkey] {#jkey}
+
+An iPhone and iPad keyboard that groups its letters into five clusters, so people who find small keys hard to hit can type with fewer mistakes, with VoiceOver support and word prediction.
+
+- Available from: App Store
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developer: [Jamie Wallace][dev-wallace]
+- Platform: iOS
+- Tech: SwiftUI, UIKit
 
 ## L {#letter-l}
 
@@ -1266,6 +1404,16 @@ JAWS scripts for the MuseScore music notation program.
 
 ## N {#letter-n}
 
+### [naqlink][naqlink] {#naqlink}
+
+Turns one computer into a small file server, so a phone, tablet or TV on the same network can fetch and send files with only a web browser.
+
+- Available from: GitHub
+- Category: [Files and system utilities](#category-files-and-system-utilities)
+- Developer: [Ahmed Samy El-khouly][dev-samy]
+- Platform: Windows
+- Tech: Python
+
 ### [Native Serials][native-serials] {#native-serials}
 
 Reports which Native Instruments music products and serial numbers are on a computer, reading locally and changing nothing.
@@ -1274,6 +1422,16 @@ Reports which Native Instruments music products and serial numbers are on a comp
 - Category: [Audio and video production](#category-audio-and-video-production)
 - Developer: [Andre "Onj" Louis][dev-louis]
 - Platform: macOS, Windows
+
+### [Navigation Sounds][navigation-sounds] {#navigation-sounds}
+
+Plays a sound for each kind of element and its state, so you can skim a page or a program by ear without hearing every word.
+
+- Available from: GitHub
+- Category: [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts)
+- Developer: [Ahmed Samy El-khouly][dev-samy]
+- Platform: NVDA
+- Tech: Python
 
 ### [NetLogger JAWS Scripts][dlee-netlogger] {#dlee-netlogger}
 
@@ -1437,6 +1595,15 @@ A Mac app for managing Parallels Desktop virtual machines with VoiceOver and the
 - Platform: macOS
 - Tech: Claude (to build), Swift, SwiftUI
 
+### [PCloud Access][pcloud-access] {#pcloud-access}
+
+Manages your pCloud files, folders, transfers and shared links in an accessible Windows program.
+
+- Available from: Developer website
+- Category: [Files and system utilities](#category-files-and-system-utilities)
+- Developer: [Andrea Dessolis][dev-dessolis]
+- Platform: Windows
+
 ### [Perspective Intelligence][perspective-intelligence] {#perspective-intelligence}
 
 A private AI assistant that chats, transcribes audio, and recognizes text in images, all on the device.
@@ -1446,6 +1613,34 @@ A private AI assistant that chats, transcribes audio, and recognizes text in ima
 - Developer: [Michael Doise][dev-doise]
 - Platform: iOS, macOS
 - Tech: On-device AI
+
+### [Perspective Meetings][perspective-meetings] {#perspective-meetings}
+
+Keeps video meeting links from Zoom, FaceTime, Google Meet and Microsoft Teams under names you choose, in folders, ready to find, to join by Siri and to sync through your own iCloud account.
+
+- Available from: App Store
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developers: [Michael Doise][dev-doise] and [Taylor Arndt][dev-arndt]
+- Platform: iOS, macOS
+
+### [Perspective Meetings for Windows][perspective-meetings-for-windows] {#perspective-meetings-for-windows}
+
+Brings meeting links, a local calendar, and iCloud calendars and contacts together in one keyboard-first program, which reads first and acts only when you press a key to act.
+
+- Available from: Developer website
+- Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+- Tech: Python, wxPython
+
+### [PetalFeed][petalfeed] {#petalfeed}
+
+A garden-themed RSS reader built for VoiceOver that follows blogs, Mastodon, Bluesky and YouTube, reads articles aloud one after another, and can summarize them on the device.
+
+- Available from: App Store
+- Category: [Documents and reading](#category-documents-and-reading)
+- Developer: [Jamie Wallace][dev-wallace]
+- Platform: iOS, macOS
 
 ### [Phonon][phonon] {#phonon}
 
@@ -1502,6 +1697,16 @@ Brings the vintage Telesensory Systems Prose 2000 speech synthesizer to modern N
 - Category: [Screen readers and speech](#category-screen-readers-and-speech)
 - Developer: [Andre "Onj" Louis][dev-louis]
 - Platform: NVDA
+
+### [PureLink][purelink] {#purelink}
+
+Watches your clipboard and cleans the links you copy, removing tracking codes before you share them.
+
+- Available from: GitHub
+- Category: [Files and system utilities](#category-files-and-system-utilities)
+- Developer: [Ahmed Samy El-khouly][dev-samy]
+- Platform: Linux, macOS, Windows
+- Tech: Rust
 
 ## Q {#letter-q}
 
@@ -1651,6 +1856,15 @@ A WordPress workbench for Windows built for screen reader users: connect a site,
 
 - Available from: Developer website
 - Category: [Productivity and daily living](#category-productivity-and-daily-living)
+- Developer: [Jeff Bishop][dev-bishop]
+- Platform: Windows
+
+### [QuillVille][quillville] {#quillville}
+
+Finds, installs, opens and updates the QUILL family of apps from one list, by the task you describe or the app's name, with the family's news and tips.
+
+- Available from: Developer website
+- Category: [Files and system utilities](#category-files-and-system-utilities)
 - Developer: [Jeff Bishop][dev-bishop]
 - Platform: Windows
 
@@ -1870,6 +2084,16 @@ JAWS scripts for the Slack app.
 - Platform: JAWS
 - Tech: JAWS scripts
 
+### [Slash Menus][slash-menus] {#slash-menus}
+
+Makes NVDA read the lists that open when you type a slash or an at sign in programs such as ChatGPT, Claude and WhatsApp.
+
+- Available from: GitHub
+- Category: [Screen reader add-ons and scripts](#category-screen-reader-add-ons-and-scripts)
+- Developer: [Kamal Yaser][dev-yaser]
+- Platform: NVDA
+- Tech: Python
+
 ### [soundWave][soundwave] {#soundwave}
 
 Renders clipboard text, typed text, files, or folders to WAV, MP3, FLAC, or M4A audio through the speech synthesizers NVDA supports, with batch processing.
@@ -1928,6 +2152,15 @@ Finds public radio streams and audio files, including podcast feeds and Internet
 - Platform: Android, macOS, Windows
 - Tech: C#, .NET 6
 
+### [Studio Player][studio-player] {#studio-player}
+
+Helps you learn music by ear, with speed and pitch control, loops, separate parts, chords and a tuner.
+
+- Available from: Developer website
+- Category: [Education and training](#category-education-and-training)
+- Developer: [Andrea Dessolis][dev-dessolis]
+- Platform: Windows
+
 ### [Survive the Wild][survive-the-wild] {#survive-the-wild}
 
 A multiplayer survival audio game.
@@ -1958,6 +2191,16 @@ A SAPI 5 voice for Windows that speaks through NVDA, so programs that talk throu
 - Tech: C++, NSIS, SAPI 5
 
 ## T {#letter-t}
+
+### [The Chat Place][the-chat-place] {#the-chat-place}
+
+Gathers your chats with Claude, ChatGPT, GitHub Copilot and Muse into one session list, worked by keyboard and screen reader.
+
+- Available from: GitHub
+- Category: [AI and visual assistance](#category-ai-and-visual-assistance)
+- Developer: [Kelly Ford][dev-ford]
+- Platform: Linux, macOS, Windows
+- Tech: ChatGPT, Claude, Python, wxPython
 
 ### [taskmon][taskmon] {#taskmon}
 
@@ -2094,6 +2337,15 @@ A command-line client for TeamTalk voice chat.
 - Developer: [Doug Lee][dev-dlee]
 - Platform: Linux, macOS, Windows
 - Tech: Python
+
+### [Tube Player][tube-player] {#tube-player}
+
+Searches, plays and downloads from YouTube, with channels and playlists, and plays internet radio too.
+
+- Available from: Developer website
+- Category: [Media and listening](#category-media-and-listening)
+- Developer: [Andrea Dessolis][dev-dessolis]
+- Platform: Windows
 
 ### [Tween and OpenTween Scripts][dlee-tween] {#dlee-tween}
 
@@ -2237,6 +2489,16 @@ Teaches new blind and low-vision iPhone and iPad users VoiceOver in short, step-
 - Developer: [Michael Doise][dev-doise]
 - Platform: iOS
 - Tech: Swift
+
+### [Voice-O-Matic][voice-o-matic] {#voice-o-matic}
+
+Turns a script into finished speech for audiobooks, podcasts and radio promos, with several voices, music and sound effects, and lets you repair only the sentences you change, all from the keyboard.
+
+- Available from: Developer website
+- Category: [Audio and video production](#category-audio-and-video-production)
+- Developer: [Jonathan Mosen][dev-mosen]
+- Platform: Windows
+- Tech: Auphonic, Claude, ElevenLabs
 
 ### [VoiceView][voiceview] {#voiceview}
 
@@ -2402,6 +2664,16 @@ JAWS scripts for YouTube, for JAWS 17 or later.
 
 ## Z {#letter-z}
 
+### [Zajel][zajel] {#zajel}
+
+Builds and sends web requests from plain labeled boxes, writing the curl command as you type and reading back the response.
+
+- Available from: GitHub
+- Category: [Developer tools and libraries](#category-developer-tools-and-libraries)
+- Developer: [Ahmed Samy El-khouly][dev-samy]
+- Platform: Windows
+- Tech: C#, .NET Framework
+
 ### [zEdit][zedit] {#zedit}
 
 A video and audio editor that trims, merges, and mixes clips and adds subtitles and audio description, with every screen tested with VoiceOver.
@@ -2439,9 +2711,10 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [SignalScope](#signalscope), Louis
 
-### Android (14 apps) {#platform-android}
+### Android (15 apps) {#platform-android}
 
 - [ACB Link](#acb-link), Doise
+- [Backtalk](#backtalk), Gillespie
 - [BlindPilot for Android](#blindpilot-android), Bracey
 - [BlindRSS for Android](#blindrss-android), Bracey
 - [Clipman](#clipman), Louis
@@ -2485,7 +2758,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 
 - [Graphiti](#graphiti), Perry
 
-### iOS (24 apps) {#platform-ios}
+### iOS (27 apps) {#platform-ios}
 
 - [ACB Link](#acb-link), Doise
 - [BlindRSS for iOS](#blindrss-ios), Bracey
@@ -2493,9 +2766,12 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Clipman](#clipman), Louis
 - [DeyesFree](#deyesfree), Tu
 - [Intersector](#intersector), Salsiccia
+- [jKey](#jkey), Wallace
 - [Lumin](#lumin), Ganesh
 - [Paper Secretary](#paper-secretary), Jones
 - [Perspective Intelligence](#perspective-intelligence), Doise
+- [Perspective Meetings](#perspective-meetings), Doise and Arndt
+- [PetalFeed](#petalfeed), Wallace
 - [Phonon](#phonon), Louis
 - [Ramblio](#ramblio), Stirland
 - [ReVision Fitness](#revision-fitness), Merren
@@ -2512,7 +2788,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [zEdit](#zedit), Karaca
 - [Zerogram](#zerogram), Karaca
 
-### JAWS (44 apps) {#platform-jaws}
+### JAWS (45 apps) {#platform-jaws}
 
 - [3CX JAWS Scripts](#dlee-3cx), Doug Lee
 - [Adobe Connect JAWS Scripts](#dlee-adobeconnect), Doug Lee
@@ -2525,6 +2801,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Dixa JAWS Scripts](#dlee-dixa), Doug Lee
 - [Dropbox JAWS Scripts](#dlee-dropbox), Doug Lee
 - [GoldWave JAWS Scripts](#dlee-goldwave), Doug Lee
+- [Google Workspace for JAWS](#google-workspace-for-jaws), Kadlik
 - [Hayaemon JAWS Scripts](#dlee-hayaemon), Doug Lee
 - [iaxRpt JAWS Scripts](#dlee-iaxrpt), Doug Lee
 - [J-Say](#jsay), Hartgen
@@ -2559,8 +2836,9 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [YouTube JAWS Scripts](#dlee-youtube), Doug Lee
 - [Zoom Professional Scripts](#zoom-meetings), Hartgen
 
-### Linux (19 apps) {#platform-linux}
+### Linux (22 apps) {#platform-linux}
 
+- [AccessiMind OS](#accessimind-os), Arıkan
 - [AccessKit](#accesskit), Campbell
 - [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [BlindFB](#blindfb), Bracey
@@ -2569,6 +2847,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [BrailleBlaster](#brailleblaster), Boyer
 - [BrailleR](#brailler), Godfrey
+- [The Chat Place](#the-chat-place), Ford
 - [Clipman](#clipman), Louis
 - [Codestats](#codestats), Gillespie
 - [DexedAccessible](#dexedaccessible), Homme
@@ -2576,12 +2855,13 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Liblouis](#liblouis), Boyer
 - [NVGT](#nvgt), Tupy
 - [Paperback](#paperback), Gillespie
+- [PureLink](#purelink), El-khouly
 - [scrfix](#dlee-scrfix), Doug Lee
 - [tdsr](#tdsr), Spivey
 - [TTCom](#ttcom), Doug Lee
 - [wx-accessible-grid](#wx-accessible-grid), Arndt
 
-### macOS (38 apps) {#platform-macos}
+### macOS (44 apps) {#platform-macos}
 
 - [AccessKit](#accesskit), Campbell
 - [AccessTerm](#accessterm), Meloy
@@ -2593,13 +2873,16 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Bookmark Tree (bmt)](#dlee-bmt), Doug Lee
 - [BrailleBlaster](#brailleblaster), Boyer
 - [BrailleR](#brailler), Godfrey
+- [The Chat Place](#the-chat-place), Ford
 - [Clipman](#clipman), Louis
 - [Codestats](#codestats), Gillespie
 - [DexedAccessible](#dexedaccessible), Homme
 - [ElevenLabs Music and Sound FX Generator](#elevenlabs-music), Louis
 - [ElevenLabs Speech Generator](#elevenlabs-speech), Louis
 - [Emacspeak](#emacspeak), Raman
+- [EqualPhoto](#equalphoto), Gillespie
 - [GHManage](#ghmanage), Ford
+- [Harmonic Thread](#harmonic-thread), Louis
 - [Image Description Toolkit](#image-description-toolkit), Ford
 - [Liblouis](#liblouis), Boyer
 - [MacDirStat](#macdirstat), Gillespie
@@ -2608,6 +2891,9 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Paperback](#paperback), Gillespie
 - [Parallels Manager](#parallels-manager), Ford
 - [Perspective Intelligence](#perspective-intelligence), Doise
+- [Perspective Meetings](#perspective-meetings), Doise and Arndt
+- [PetalFeed](#petalfeed), Wallace
+- [PureLink](#purelink), El-khouly
 - [Quill](#quill), Bishop and Arndt
 - [RABBIT](#rabbit), Barth
 - [Ramblio](#ramblio), Stirland
@@ -2622,17 +2908,21 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [VAL: Voice, Alarm & Chimes](#val), Williams
 - [wx-accessible-grid](#wx-accessible-grid), Arndt
 
-### NVDA (27 apps) {#platform-nvda}
+### NVDA (32 apps) {#platform-nvda}
 
 - [Add-on Updater](#addon-updater), Joseph Lee
 - [AI Content Describer](#ai-content-describer), Temm
 - [Apollo II for NVDA](#apollo-ii-nvda), Louis
+- [Audio Switcher](#audio-switcher), Yaser
 - [BrowserNav](#browsernav), Malykh
 - [Date Parser](#date-parser), Louis
 - [FastRead](#fastread), Louis
 - [HomerView](#homerview), Mazrui
 - [IndentNav](#indentnav), Malykh
+- [Instant Access](#instant-access), Yaser
+- [Instant Timer](#instant-timer), Yaser
 - [Minuter](#minuter), Louis
+- [Navigation Sounds](#navigation-sounds), El-khouly
 - [News Fusion](#news-fusion), Louis
 - [NVDA Add-ons by Derek Riemer](#riemer-addons), Riemer
 - [NVDA Coach](#nvda-coach), Gebhard
@@ -2643,6 +2933,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Samsung Galaxy Voices](#samsung-galaxy-voices), Louis
 - [Samsung TV Voices](#samsung-tv-voices), Louis
 - [SentenceNav](#sentencenav), Malykh
+- [Slash Menus](#slash-menus), Yaser
 - [soundWave](#soundwave), Louis
 - [StationPlaylist](#stationplaylist), Joseph Lee
 - [TeamSpeak NVDA Add-on](#dlee-teamspeak-nvda), Doug Lee
@@ -2690,10 +2981,11 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Windows (101 apps) {#platform-windows}
+### Windows (118 apps) {#platform-windows}
 
 - [2htm](#app-2htm), Mazrui
 - [Accessible Live Captions](#accessible-live-captions), Ford
+- [AccessiMind OS](#accessimind-os), Arıkan
 - [AccessKit](#accesskit), Campbell
 - [AllToMidi](#alltomidi), Louis
 - [American Explorer](#american-explorer), Gebhard
@@ -2711,7 +3003,9 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [BrailleBlaster](#brailleblaster), Boyer
 - [BrailleKeyboard](#braillekeyboard), Adams
 - [BrailleR](#brailler), Godfrey
+- [The Chat Place](#the-chat-place), Ford
 - [Clipman](#clipman), Louis
+- [ClipType](#cliptype), El-khouly
 - [Codestats](#codestats), Gillespie
 - [DbDo](#dbdo), Mazrui
 - [DexedAccessible](#dexedaccessible), Homme
@@ -2726,6 +3020,11 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [FM-DX Servers Lister](#fmdx-servers-lister), Dash
 - [GHManage](#ghmanage), Ford
 - [GitHub Downloader](#github-downloader), Apollaro
+- [Gram Access](#gram-access), Dessolis
+- [Harmonic Thread](#harmonic-thread), Louis
+- [HDX Recorder](#hdx-recorder), Dessolis
+- [HDX Video Edit](#hdx-video-edit), Dessolis
+- [HDX VM](#hdx-vm), Dessolis
 - [HearthstoneAccess Patcher](#hearthstone-patcher), Leiby
 - [HomerDev](#homerdev), Mazrui
 - [HomerScribe](#homerscribe), Mazrui
@@ -2738,15 +3037,19 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [MidiToMove](#miditomove), Louis
 - [Mini Load](#mini-load), Dash
 - [MoveToMidi](#movetomidi), Louis
+- [naqlink](#naqlink), El-khouly
 - [Native Serials](#native-serials), Louis
 - [NVDA](#nvda), Curran and Teh
 - [NVDA Sync](#nvda-sync), Louis
 - [NVGT](#nvgt), Tupy
 - [Paperback](#paperback), Gillespie
+- [PCloud Access](#pcloud-access), Dessolis
+- [Perspective Meetings for Windows](#perspective-meetings-for-windows), Bishop
 - [PlanCake](#plancake), Polykanine
 - [podHarvest](#podharvest), Bishop
 - [PortableApps Sync](#portableapps-sync), Louis
 - [The Prompt Vault](#prompt-vault), Gebhard
+- [PureLink](#purelink), El-khouly
 - [QRead](#qread), Toth
 - [QuickCalc](#quickcalc), Ford
 - [QuickMail](#quickmail), Ford
@@ -2763,6 +3066,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Quill Transcribe](#quill-transcribe), Bishop
 - [Quill Weather](#quill-weather), Bishop
 - [QuillPress](#quillpress), Bishop
+- [QuillVille](#quillville), Bishop
 - [RABBIT](#rabbit), Barth
 - [Ramblio](#ramblio), Stirland
 - [Remote Incident Manager](#rim), Campbell
@@ -2773,6 +3077,7 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [Sports Scores](#sports-scores), Ford
 - [SpotKeys](#spotkeys), Leiby
 - [StreamSift](#streamsift), Louis
+- [Studio Player](#studio-player), Dessolis
 - [Survive the Wild](#survive-the-wild), Tupy
 - [Syntherceptor](#syntherceptor), Teh
 - [taskmon](#taskmon), Gillespie
@@ -2783,16 +3088,19 @@ Platforms in alphabetical order, each with its apps ordered by title. An app on 
 - [TifloAcosta App](#tifloacosta-app), Acosta
 - [Time Zone Teller](#time-zone-teller), Leiby
 - [TTCom](#ttcom), Doug Lee
+- [Tube Player](#tube-player), Dessolis
 - [TweeseCake](#tweesecake), Stirland
 - [urlCheck](#urlcheck), Mazrui
 - [urlFido](#urlfido), Mazrui
 - [vmtest](#vmtest), Ford
+- [Voice-O-Matic](#voice-o-matic), Mosen
 - [WeatherFast](#weatherfast), Ford
 - [What Was That](#what-was-that), Leiby
 - [Word Champion](#word-champion), Gebhard
 - [wx-accessible-grid](#wx-accessible-grid), Arndt
 - [wx-accessible-menubar](#wx-accessible-menubar), Arndt
 - [wx-accessible-webview](#wx-accessible-webview), Arndt
+- [Zajel](#zajel), El-khouly
 
 ## Apps by Category {#apps-by-category}
 
@@ -2808,17 +3116,19 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [GLOW Accessibility Toolkit](#glow), Bishop
 - [urlCheck](#urlcheck), Mazrui
 
-### AI and visual assistance (7 apps) {#category-ai-and-visual-assistance}
+### AI and visual assistance (9 apps) {#category-ai-and-visual-assistance}
 
 - [Binclusive Content Studio](#binclusive-content-studio), Nalbant
 - [BlindPilot for Android](#blindpilot-android), Bracey
+- [The Chat Place](#the-chat-place), Ford
+- [EqualPhoto](#equalphoto), Gillespie
 - [Image Description Toolkit](#image-description-toolkit), Ford
 - [Perspective Intelligence](#perspective-intelligence), Doise
 - [ScribeMe](#scribeme), Morad
 - [Seeing AI](#seeing-ai), Shaikh
 - [Vision AI Assistant](#vision-ai-assistant), Lovely
 
-### Audio and video production (21 apps) {#category-audio-and-video-production}
+### Audio and video production (26 apps) {#category-audio-and-video-production}
 
 - [AllToMidi](#alltomidi), Louis
 - [App2Clap](#app2clap), Teh
@@ -2826,6 +3136,10 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [DexedAccessible](#dexedaccessible), Homme
 - [ElevenLabs Music and Sound FX Generator](#elevenlabs-music), Louis
 - [ElevenLabs Speech Generator](#elevenlabs-speech), Louis
+- [Harmonic Thread](#harmonic-thread), Louis
+- [HDX Recorder](#hdx-recorder), Dessolis
+- [HDX Video Edit](#hdx-video-edit), Dessolis
+- [HDX VM](#hdx-vm), Dessolis
 - [HomerScribe](#homerscribe), Mazrui
 - [MidiCleaner](#midicleaner), Louis
 - [MidiToMove](#miditomove), Louis
@@ -2839,6 +3153,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [ReaKontrol](#reakontrol), Teh
 - [TG Drop Deck](#tg-drop-deck), Gebhard
 - [TG Spaces](#tg-spaces), Gebhard
+- [Voice-O-Matic](#voice-o-matic), Mosen
 - [What Was That](#what-was-that), Leiby
 - [zEdit](#zedit), Karaca
 
@@ -2849,12 +3164,13 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Graphiti](#graphiti), Perry
 - [Liblouis](#liblouis), Boyer
 
-### Communication (10 apps) {#category-communication}
+### Communication (11 apps) {#category-communication}
 
 - [Accessible Live Captions](#accessible-live-captions), Ford
 - [BlindFB](#blindfb), Bracey
 - [Fedra](#fedra), Gillespie
 - [GoTalker](#gotalker), Tu
+- [Gram Access](#gram-access), Dessolis
 - [Lumin](#lumin), Ganesh
 - [QuickMail](#quickmail), Ford
 - [Ramblio](#ramblio), Stirland
@@ -2862,7 +3178,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [TweeseCake](#tweesecake), Stirland
 - [Zerogram](#zerogram), Karaca
 
-### Developer tools and libraries (19 apps) {#category-developer-tools-and-libraries}
+### Developer tools and libraries (20 apps) {#category-developer-tools-and-libraries}
 
 - [AccDC API](#accdc), Garaventa
 - [AccDC Technical Style Guide](#tsg), Garaventa
@@ -2883,8 +3199,9 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [wx-accessible-grid](#wx-accessible-grid), Arndt
 - [wx-accessible-menubar](#wx-accessible-menubar), Arndt
 - [wx-accessible-webview](#wx-accessible-webview), Arndt
+- [Zajel](#zajel), El-khouly
 
-### Documents and reading (14 apps) {#category-documents-and-reading}
+### Documents and reading (15 apps) {#category-documents-and-reading}
 
 - [2htm](#app-2htm), Mazrui
 - [bookFido](#bookfido), Mazrui
@@ -2892,6 +3209,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Fanfic Downloader](#fanfic-downloader), Louis
 - [Paper Secretary](#paper-secretary), Jones
 - [Paperback](#paperback), Gillespie
+- [PetalFeed](#petalfeed), Wallace
 - [PlanCake](#plancake), Polykanine
 - [QRead](#qread), Toth
 - [Quill](#quill), Bishop and Arndt
@@ -2901,26 +3219,32 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [ScanMaster](#scanmaster), Moodley
 - [TG Imprint](#tg-imprint), Gebhard
 
-### Education and training (5 apps) {#category-education-and-training}
+### Education and training (6 apps) {#category-education-and-training}
 
 - [American Explorer](#american-explorer), Gebhard
 - [NVDA Coach](#nvda-coach), Gebhard
+- [Studio Player](#studio-player), Dessolis
 - [TifloAcosta App](#tifloacosta-app), Acosta
 - [VO Starter](#vo-starter), Doise
 - [Word Champion](#word-champion), Gebhard
 
-### Files and system utilities (17 apps) {#category-files-and-system-utilities}
+### Files and system utilities (22 apps) {#category-files-and-system-utilities}
 
 - [AVM (Accessible Virtual Machine)](#avm), Meloy
 - [BatCon](#batcon), Mazrui
 - [Clipman](#clipman), Louis
+- [ClipType](#cliptype), El-khouly
 - [FileDentify](#filedentify), Louis
 - [FileDir](#filedir), Mazrui
 - [Hyper-V Manage](#hyperv-manage), Ford
 - [MacDirStat](#macdirstat), Gillespie
+- [naqlink](#naqlink), El-khouly
 - [NVDA Sync](#nvda-sync), Louis
 - [Parallels Manager](#parallels-manager), Ford
+- [PCloud Access](#pcloud-access), Dessolis
 - [PortableApps Sync](#portableapps-sync), Louis
+- [PureLink](#purelink), El-khouly
+- [QuillVille](#quillville), Bishop
 - [Remote Incident Manager](#rim), Campbell
 - [Sensor Readout](#sensor-readout), Louis
 - [SIC! (Simple Image Converter)](#sic), Polykanine
@@ -2939,7 +3263,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [nvgt-bridge](#nvgt-bridge), Gillespie
 - [Survive the Wild](#survive-the-wild), Tupy
 
-### Media and listening (15 apps) {#category-media-and-listening}
+### Media and listening (16 apps) {#category-media-and-listening}
 
 - [ACB Link](#acb-link), Doise
 - [BlindRadio](#blindradio), Bracey
@@ -2956,8 +3280,9 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Sports Scores](#sports-scores), Ford
 - [SpotKeys](#spotkeys), Leiby
 - [StreamSift](#streamsift), Louis
+- [Tube Player](#tube-player), Dessolis
 
-### Productivity and daily living (22 apps) {#category-productivity-and-daily-living}
+### Productivity and daily living (25 apps) {#category-productivity-and-daily-living}
 
 - [Anova Oven Bridge](#anova-oven-bridge), Bahram
 - [Audiom](#audiom), Biggs and Toth
@@ -2967,7 +3292,10 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Date Parser](#date-parser), Louis
 - [DbDo](#dbdo), Mazrui
 - [Intersector](#intersector), Salsiccia
+- [jKey](#jkey), Wallace
 - [NFB 2026 Convention Web App](#nfb26), Meddaugh
+- [Perspective Meetings](#perspective-meetings), Doise and Arndt
+- [Perspective Meetings for Windows](#perspective-meetings-for-windows), Bishop
 - [The Prompt Vault](#prompt-vault), Gebhard
 - [QuickCalc](#quickcalc), Ford
 - [Quill Inkwell](#quill-inkwell), Bishop
@@ -2982,7 +3310,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [WeatherFast](#weatherfast), Ford
 - [Your Medication Station](#your-medication-station), Huffman
 
-### Screen reader add-ons and scripts (62 apps) {#category-screen-reader-add-ons-and-scripts}
+### Screen reader add-ons and scripts (68 apps) {#category-screen-reader-add-ons-and-scripts}
 
 - [3CX JAWS Scripts](#dlee-3cx), Doug Lee
 - [Add-on Updater](#addon-updater), Joseph Lee
@@ -2990,6 +3318,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [AI Content Describer](#ai-content-describer), Temm
 - [Alexa JAWS Scripts](#dlee-alexa), Doug Lee
 - [Audible JAWS Scripts](#dlee-audible), Doug Lee
+- [Audio Switcher](#audio-switcher), Yaser
 - [BrowserNav](#browsernav), Malykh
 - [BX, the JAWS Toolbox](#dlee-bx), Doug Lee
 - [Dell Audio JAWS Scripts](#dlee-dell), Doug Lee
@@ -2999,10 +3328,13 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Dropbox JAWS Scripts](#dlee-dropbox), Doug Lee
 - [FastRead](#fastread), Louis
 - [GoldWave JAWS Scripts](#dlee-goldwave), Doug Lee
+- [Google Workspace for JAWS](#google-workspace-for-jaws), Kadlik
 - [Hayaemon JAWS Scripts](#dlee-hayaemon), Doug Lee
 - [HomerView](#homerview), Mazrui
 - [iaxRpt JAWS Scripts](#dlee-iaxrpt), Doug Lee
 - [IndentNav](#indentnav), Malykh
+- [Instant Access](#instant-access), Yaser
+- [Instant Timer](#instant-timer), Yaser
 - [J-Say](#jsay), Hartgen
 - [JAWS Alert Manager (JAM)](#dlee-jam), Doug Lee
 - [JGauge](#dlee-jgauge), Doug Lee
@@ -3013,6 +3345,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [Minuter](#minuter), Louis
 - [Movies and TV JAWS Scripts](#dlee-mtv), Doug Lee
 - [MuseScore Scripts](#dlee-musescore), Doug Lee
+- [Navigation Sounds](#navigation-sounds), El-khouly
 - [NetLogger JAWS Scripts](#dlee-netlogger), Doug Lee
 - [NVDA Add-ons by Derek Riemer](#riemer-addons), Riemer
 - [NVDA Remote](#nvda-remote), Spivey and Toth
@@ -3024,6 +3357,7 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [RT Systems RadioEngine JAWS Scripts](#dlee-radioengine), Doug Lee
 - [SentenceNav](#sentencenav), Malykh
 - [Slack JAWS Scripts](#dlee-slack), Doug Lee
+- [Slash Menus](#slash-menus), Yaser
 - [soundWave](#soundwave), Louis
 - [StationPlaylist](#stationplaylist), Joseph Lee
 - [TeamSpeak JAWS Scripts](#dlee-teamspeak), Doug Lee
@@ -3047,9 +3381,11 @@ Categories in alphabetical order, each with its apps ordered by title.
 - [YouTube JAWS Scripts](#dlee-youtube), Doug Lee
 - [Zoom Professional Scripts](#zoom-meetings), Hartgen
 
-### Screen readers and speech (13 apps) {#category-screen-readers-and-speech}
+### Screen readers and speech (15 apps) {#category-screen-readers-and-speech}
 
+- [AccessiMind OS](#accessimind-os), Arıkan
 - [Apollo II for NVDA](#apollo-ii-nvda), Louis
+- [Backtalk](#backtalk), Gillespie
 - [ClaudeSpeak](#claudespeak), Ford
 - [Emacspeak](#emacspeak), Raman
 - [evvdroid](#evvdroid), Gillespie
@@ -3079,9 +3415,14 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [GitHub Downloader](#github-downloader)
 
-### [Taylor Arndt][dev-arndt] (7 apps) {#by-dev-arndt}
+### [Sarper Arıkan][dev-arikan] (1 app) {#by-dev-arikan}
+
+- [AccessiMind OS](#accessimind-os)
+
+### [Taylor Arndt][dev-arndt] (8 apps) {#by-dev-arndt}
 
 - [Accessibility Agents](#accessibility-agents)
+- [Perspective Meetings](#perspective-meetings)
 - [Quill](#quill)
 - [Start Testing](#start-testing)
 - [Swift Agents](#swift-agent-team)
@@ -3101,10 +3442,11 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 
 - [Audiom](#audiom)
 
-### [Jeff Bishop][dev-bishop] (16 apps) {#by-dev-bishop}
+### [Jeff Bishop][dev-bishop] (18 apps) {#by-dev-bishop}
 
 - [Accessibility Agents](#accessibility-agents)
 - [GLOW Accessibility Toolkit](#glow)
+- [Perspective Meetings for Windows](#perspective-meetings-for-windows)
 - [podHarvest](#podharvest)
 - [Quill](#quill)
 - [Quill Cast](#quill-cast)
@@ -3119,6 +3461,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Quill Transcribe](#quill-transcribe)
 - [Quill Weather](#quill-weather)
 - [QuillPress](#quillpress)
+- [QuillVille](#quillville)
 
 ### [John Boyer][dev-boyer] (2 apps) {#by-dev-boyer}
 
@@ -3155,22 +3498,42 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Mini Load](#mini-load)
 - [TD Sound Manager](#td-sound-manager)
 
-### [Michael Doise][dev-doise] (4 apps) {#by-dev-doise}
+### [Andrea Dessolis][dev-dessolis] (7 apps) {#by-dev-dessolis}
+
+- [Gram Access](#gram-access)
+- [HDX Recorder](#hdx-recorder)
+- [HDX Video Edit](#hdx-video-edit)
+- [HDX VM](#hdx-vm)
+- [PCloud Access](#pcloud-access)
+- [Studio Player](#studio-player)
+- [Tube Player](#tube-player)
+
+### [Michael Doise][dev-doise] (5 apps) {#by-dev-doise}
 
 - [ACB Link](#acb-link)
 - [Perspective Intelligence](#perspective-intelligence)
+- [Perspective Meetings](#perspective-meetings)
 - [VO Starter](#vo-starter)
 - [WayAround](#wayaround)
+
+### [Ahmed Samy El-khouly][dev-samy] (5 apps) {#by-dev-samy}
+
+- [ClipType](#cliptype)
+- [naqlink](#naqlink)
+- [Navigation Sounds](#navigation-sounds)
+- [PureLink](#purelink)
+- [Zajel](#zajel)
 
 ### [Liam Erven][dev-erven] (1 app) {#by-dev-erven}
 
 - [LWorks Audio Games](#lworks)
 
-### [Kelly Ford][dev-ford] (14 apps) {#by-dev-ford}
+### [Kelly Ford][dev-ford] (15 apps) {#by-dev-ford}
 
 - [Accessible Live Captions](#accessible-live-captions)
 - [audio-demo and sr-test](#audio-demo)
 - [The Card Place](#card-place)
+- [The Chat Place](#the-chat-place)
 - [ClaudeSpeak](#claudespeak)
 - [GHManage](#ghmanage)
 - [Hyper-V Manage](#hyperv-manage)
@@ -3202,9 +3565,11 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [TG Spaces](#tg-spaces)
 - [Word Champion](#word-champion)
 
-### [Quin Gillespie][dev-gillespie] (7 apps) {#by-dev-gillespie}
+### [Quin Gillespie][dev-gillespie] (9 apps) {#by-dev-gillespie}
 
+- [Backtalk](#backtalk)
 - [Codestats](#codestats)
+- [EqualPhoto](#equalphoto)
 - [evvdroid](#evvdroid)
 - [Fedra](#fedra)
 - [MacDirStat](#macdirstat)
@@ -3242,6 +3607,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 ### [VaShaun Jones][dev-jones-vashaun] (1 app) {#by-dev-jones-vashaun}
 
 - [Paper Secretary](#paper-secretary)
+
+### [Cory Kadlik][dev-kadlik] (1 app) {#by-dev-kadlik}
+
+- [Google Workspace for JAWS](#google-workspace-for-jaws)
 
 ### [Meriç Karaca][dev-karaca] (2 apps) {#by-dev-karaca}
 
@@ -3312,7 +3681,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Time Zone Teller](#time-zone-teller)
 - [What Was That](#what-was-that)
 
-### [Andre "Onj" Louis][dev-louis] (27 apps) {#by-dev-louis}
+### [Andre "Onj" Louis][dev-louis] (28 apps) {#by-dev-louis}
 
 - [AllToMidi](#alltomidi)
 - [Apollo II for NVDA](#apollo-ii-nvda)
@@ -3323,6 +3692,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [Fanfic Downloader](#fanfic-downloader)
 - [FastRead](#fastread)
 - [FileDentify](#filedentify)
+- [Harmonic Thread](#harmonic-thread)
 - [MidiCleaner](#midicleaner)
 - [MidiToMove](#miditomove)
 - [Minuter](#minuter)
@@ -3388,6 +3758,10 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 ### [Mark Morad][dev-morad] (1 app) {#by-dev-morad}
 
 - [ScribeMe](#scribeme)
+
+### [Jonathan Mosen][dev-mosen] (1 app) {#by-dev-mosen}
+
+- [Voice-O-Matic](#voice-o-matic)
 
 ### [Marc Mulcahy][dev-mulcahy] (1 app) {#by-dev-mulcahy}
 
@@ -3463,23 +3837,56 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 - [NVGT](#nvgt)
 - [Survive the Wild](#survive-the-wild)
 
+### [Jamie Wallace][dev-wallace] (2 apps) {#by-dev-wallace}
+
+- [jKey](#jkey)
+- [PetalFeed](#petalfeed)
+
 ### [Quinton Williams][dev-williams] (1 app) {#by-dev-williams}
 
 - [VAL: Voice, Alarm & Chimes](#val)
 
+### [Kamal Yaser][dev-yaser] (4 apps) {#by-dev-yaser}
+
+- [Audio Switcher](#audio-switcher)
+- [Instant Access](#instant-access)
+- [Instant Timer](#instant-timer)
+- [Slash Menus](#slash-menus)
+
+[accessimind-os]: https://github.com/sarperarikan/AccessiMind-OS
 [anova-oven-bridge]: https://github.com/sinabahram/anova-oven-bridge
 [app-2htm]: https://github.com/JamalMazrui/2htm
+[audio-switcher]: https://github.com/kamalyaser31/nvda-audio-switcher
 [audiom]: https://audiom.net/
+[backtalk]: https://github.com/trypsynth/backtalk
 [binclusive-content-studio]: https://studio.binclusive.io/signup
 [brailler]: https://github.com/ajrgodfrey/BrailleR
+[cliptype]: https://github.com/ahmedthebest31/ClipType
 [deyesfree]: https://apps.apple.com/us/app/deyesfree/id1551470604
+[equalphoto]: https://github.com/trypsynth/EqualPhoto
 [github-downloader]: https://github.com/GianlucaApollaro/Github-Downloader
 [acb-link]: https://link.acb.org/
 [accdc]: https://github.com/WhatSock/accdc
+[google-workspace-for-jaws]: https://github.com/corykad/google-workspace-for-jaws
 [gotalker]: https://apps.apple.com/us/app/id1563978592
+[gram-access]: https://andreadessolis.com/en/gramaccess.html
+[harmonic-thread]: https://github.com/OnjLouis/Harmonic-Thread
+[hdx-recorder]: https://andreadessolis.com/en/hdx-recorder.html
+[hdx-video-edit]: https://andreadessolis.com/en/hdx-video-edit.html
+[hdx-vm]: https://andreadessolis.com/en/hdx-vm.html
+[instant-access]: https://github.com/kamalyaser31/instantAccess
+[instant-timer]: https://github.com/kamalyaser31/instantTimer
+[jkey]: https://apps.apple.com/us/app/jkey-accessible-keyboard/id6746700520
 [macdirstat]: https://github.com/trypsynth/MacDirStat
+[naqlink]: https://github.com/ahmedthebest31/naqlink
+[navigation-sounds]: https://github.com/ahmedthebest31/navsounds
 [paper-secretary]: https://apps.apple.com/us/app/paper-secretary/id6834084891
+[pcloud-access]: https://andreadessolis.com/en/pcloud-access.html
+[perspective-meetings]: https://apps.apple.com/app/id6482987795
+[perspective-meetings-for-windows]: https://www.quillforall.org/meetings
+[petalfeed]: https://apps.apple.com/us/app/petalfeed-rss-reader/id6760257782
 [podharvest]: https://github.com/Community-Access/podharvest
+[purelink]: https://github.com/ahmedthebest31/PureLink
 [quill-cast]: https://quillforall.org/docs/cast-userguide.html
 [quill-converter]: https://quillforall.org/converter.html
 [quill-github]: https://quillforall.org/docs/quillgithub-userguide.html
@@ -3491,9 +3898,13 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [quill-transcribe]: https://quillforall.org/docs/transcribe-userguide.html
 [quill-weather]: https://quillforall.org/weather/
 [quillpress]: https://quillforall.org/docs/quillpress-userguide.html
+[quillville]: https://www.quillforall.org/quillville/
 [rabbit]: https://github.com/Timtam/rabbit
 [scanmaster]: https://github.com/DeenadayalanMoodley/ScanMaster-releases/releases
+[slash-menus]: https://github.com/kamalyaser31/slashMenus
 [streamsift]: https://github.com/OnjLouis/StreamSift
+[studio-player]: https://andreadessolis.com/en/studio-player.html
+[the-chat-place]: https://github.com/TheIdeaPlace/AIChat
 [tsg]: https://github.com/WhatSock/tsg
 [accessibility-agents]: https://github.com/Community-Access/accessibility-agents
 [accessible-live-captions]: https://github.com/kellylford/LiveCaptionsWithAccessibility/releases
@@ -3575,12 +3986,14 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [tifloacosta-app]: https://tifloacosta.com/
 [tonys-enhancements]: https://github.com/mltony/nvda-tonys-enhancements
 [ttcom]: https://dlee.org/teamtalk/
+[tube-player]: https://andreadessolis.com/en/tube-player.html
 [urlcheck]: https://github.com/JamalMazrui/urlCheck
 [urlfido]: https://github.com/JamalMazrui/urlFido
 [val]: https://apps.apple.com/us/app/val-voice-alarm-chimes/id6760596283
 [vision-ai-assistant]: https://visionaiassistant.com
 [vmtest]: https://github.com/kellylford/TheWorkBench
 [vo-starter]: https://apps.apple.com/us/app/vo-starter/id6455786629
+[voice-o-matic]: https://mosen.org/voiceomatic/
 [voiceview]: https://www.amazon.com/b?node=21213727011
 [intersector]: https://apps.apple.com/us/app/intersector/id6777891238
 [lumin]: https://apps.apple.com/app/id6762822189
@@ -3590,6 +4003,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [wx-accessible-grid]: https://github.com/Community-Access/wx-accessible-grid
 [wx-accessible-menubar]: https://github.com/Community-Access/wx-accessible-menubar
 [wx-accessible-webview]: https://github.com/Community-Access/wx-accessible-webview
+[zajel]: https://github.com/ahmedthebest31/Zajel
 [zedit]: https://apps.apple.com/us/app/zedit/id6768833999
 [zerogram]: https://apps.apple.com/us/app/zerogram/id6792581455
 [zoom-meetings]: https://hartgenconsultancy.com/zoom-professional-scripts/
@@ -3693,6 +4107,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-acosta]: https://jamalmazrui.github.io/BlindDevelopers/#dev-acosta
 [dev-adams]: https://jamalmazrui.github.io/BlindDevelopers/#dev-adams
 [dev-apollaro]: https://jamalmazrui.github.io/BlindDevelopers/#dev-apollaro
+[dev-arikan]: https://jamalmazrui.github.io/BlindDevelopers/#dev-arikan
 [dev-arndt]: https://jamalmazrui.github.io/BlindDevelopers/#dev-arndt
 [dev-bahram]: https://jamalmazrui.github.io/BlindDevelopers/#dev-bahram
 [dev-barth]: https://jamalmazrui.github.io/BlindDevelopers/#dev-barth
@@ -3704,6 +4119,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-campbell]: https://jamalmazrui.github.io/BlindDevelopers/#dev-campbell
 [dev-curran]: https://jamalmazrui.github.io/BlindDevelopers/#dev-curran
 [dev-dash]: https://jamalmazrui.github.io/BlindDevelopers/#dev-dash
+[dev-dessolis]: https://jamalmazrui.github.io/BlindDevelopers/#dev-dessolis
 [dev-doise]: https://jamalmazrui.github.io/BlindDevelopers/#dev-doise
 [dev-erven]: https://jamalmazrui.github.io/BlindDevelopers/#dev-erven
 [dev-ford]: https://jamalmazrui.github.io/BlindDevelopers/#dev-ford
@@ -3716,6 +4132,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-hartgen]: https://jamalmazrui.github.io/BlindDevelopers/#dev-hartgen
 [dev-henter]: https://jamalmazrui.github.io/BlindDevelopers/#dev-henter
 [dev-jones-vashaun]: https://jamalmazrui.github.io/BlindDevelopers/#dev-jones-vashaun
+[dev-kadlik]: https://jamalmazrui.github.io/BlindDevelopers/#dev-kadlik
 [dev-karaca]: https://jamalmazrui.github.io/BlindDevelopers/#dev-karaca
 [dev-dlee]: https://jamalmazrui.github.io/BlindDevelopers/#dev-dlee
 [dev-jlee]: https://jamalmazrui.github.io/BlindDevelopers/#dev-jlee
@@ -3729,6 +4146,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-merren]: https://jamalmazrui.github.io/BlindDevelopers/#dev-merren
 [dev-moodley]: https://jamalmazrui.github.io/BlindDevelopers/#dev-moodley
 [dev-morad]: https://jamalmazrui.github.io/BlindDevelopers/#dev-morad
+[dev-mosen]: https://jamalmazrui.github.io/BlindDevelopers/#dev-mosen
 [dev-mulcahy]: https://jamalmazrui.github.io/BlindDevelopers/#dev-mulcahy
 [dev-nalbant]: https://jamalmazrui.github.io/BlindDevelopers/#dev-nalbant
 [dev-perry]: https://jamalmazrui.github.io/BlindDevelopers/#dev-perry
@@ -3736,6 +4154,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-raman]: https://jamalmazrui.github.io/BlindDevelopers/#dev-raman
 [dev-riemer]: https://jamalmazrui.github.io/BlindDevelopers/#dev-riemer
 [dev-salsiccia]: https://jamalmazrui.github.io/BlindDevelopers/#dev-salsiccia
+[dev-samy]: https://jamalmazrui.github.io/BlindDevelopers/#dev-samy
 [dev-shaikh]: https://jamalmazrui.github.io/BlindDevelopers/#dev-shaikh
 [dev-spivey]: https://jamalmazrui.github.io/BlindDevelopers/#dev-spivey
 [dev-stirland]: https://jamalmazrui.github.io/BlindDevelopers/#dev-stirland
@@ -3744,6 +4163,7 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dev-toth]: https://jamalmazrui.github.io/BlindDevelopers/#dev-toth
 [dev-tu]: https://jamalmazrui.github.io/BlindDevelopers/#dev-tu
 [dev-tupy]: https://jamalmazrui.github.io/BlindDevelopers/#dev-tupy
+[dev-wallace]: https://jamalmazrui.github.io/BlindDevelopers/#dev-wallace
 [dev-williams]: https://jamalmazrui.github.io/BlindDevelopers/#dev-williams
 [app-2htm-setup]: https://github.com/JamalMazrui/2htm/releases/latest/download/2htm_setup.exe
 [bookfido-setup]: https://github.com/JamalMazrui/bookFido/releases/latest/download/bookFido_setup.exe
@@ -3769,3 +4189,4 @@ Developers in alphabetical order by surname, each with apps ordered by title. Ea
 [dexedaccessible]: https://github.com/jhomme/dexedAccessible
 [dev-homme]: https://jamalmazrui.github.io/BlindDevelopers/#dev-homme
 [dev-huffman]: https://jamalmazrui.github.io/BlindDevelopers/#dev-huffman
+[dev-yaser]: https://jamalmazrui.github.io/BlindDevelopers/#dev-yaser
